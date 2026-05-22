@@ -1,0 +1,1001 @@
+Transaction_ID,Customer_ID,Amount,Transaction_Time,Merchant,Location,Risk_Score,Fraud_Flag,Fraud_Reason
+243,1,10635.59,2026-05-08 22:55:36.274190,Amazon,Mumbai,0,NO,Normal Transaction
+173,1,18467.44,2026-05-09 17:38:36.273193,Flipkart,Mumbai,50,NO,High transaction amount
+147,1,14824.02,2026-05-10 16:29:36.273193,Flipkart,Delhi,20,NO,High-risk location
+308,1,2522.56,2026-05-10 21:49:36.274190,Uber,Bangalore,0,NO,Normal Transaction
+291,1,13618.76,2026-05-11 08:37:36.274190,Flipkart,Delhi,20,NO,High-risk location
+138,1,9146.77,2026-05-11 16:17:36.273193,Swiggy,Kolkata,0,NO,Normal Transaction
+941,1,6662.27,2026-05-12 08:29:36.300213,Swiggy,Bangalore,0,NO,Normal Transaction
+479,1,6679.24,2026-05-13 15:35:36.297214,Flipkart,Mumbai,0,NO,Normal Transaction
+727,1,2585.42,2026-05-14 10:04:36.299213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+610,1,921.5,2026-05-15 10:36:36.298213,Uber,Delhi,20,NO,High-risk location
+384,1,16902.33,2026-05-15 22:23:36.296217,Amazon,Kolkata,50,NO,High transaction amount
+969,1,6817.31,2026-05-16 11:31:36.301213,Flipkart,Delhi,20,NO,High-risk location
+194,1,11924.33,2026-05-16 22:42:36.273193,Flipkart,Mumbai,0,NO,Normal Transaction
+849,1,4444.71,2026-05-17 23:05:36.300213,ATM,Mumbai,20,NO,Suspicious merchant
+833,1,3983.11,2026-05-18 03:03:36.300213,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+736,1,6512.02,2026-05-19 05:40:36.299213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+36,2,5940.06,2026-05-10 04:42:36.272193,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+184,2,10353.3,2026-05-12 02:18:36.273193,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+37,2,7926.13,2026-05-12 03:07:36.272193,Uber,Kolkata,25,NO,Night transaction
+609,2,10733.87,2026-05-14 23:44:36.298213,ATM,Kolkata,20,NO,Suspicious merchant
+386,2,8081.12,2026-05-16 19:36:36.296217,Flipkart,Kolkata,0,NO,Normal Transaction
+247,2,7175.38,2026-05-17 15:03:36.274190,ATM,Kolkata,20,NO,Suspicious merchant
+264,2,2965.24,2026-05-18 01:09:36.274190,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+110,2,19004.96,2026-05-18 11:17:36.273193,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+724,2,5786.87,2026-05-20 03:39:36.299213,Uber,Bangalore,25,NO,Night transaction
+120,2,6123.08,2026-05-20 05:28:36.273193,Amazon,Delhi,20,NO,High-risk location
+980,2,12378.03,2026-05-20 10:29:36.301213,Flipkart,Bangalore,0,NO,Normal Transaction
+550,2,10882.73,2026-05-21 06:19:36.297214,Swiggy,Kolkata,0,NO,Normal Transaction
+402,2,7808.03,2026-05-21 15:25:36.296217,ATM,Kolkata,20,NO,Suspicious merchant
+597,3,7233.43,2026-05-08 22:02:36.298213,ATM,Bangalore,20,NO,Suspicious merchant
+221,3,11076.33,2026-05-10 22:26:36.274190,Uber,Bangalore,0,NO,Normal Transaction
+850,3,11502.39,2026-05-11 00:56:36.300213,Uber,Mumbai,25,NO,Night transaction
+345,3,255.43,2026-05-12 19:59:36.296217,ATM,Bangalore,20,NO,Suspicious merchant
+348,3,4810.22,2026-05-13 10:24:36.296217,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+678,3,12864.78,2026-05-14 09:33:36.298213,Amazon,Bangalore,0,NO,Normal Transaction
+524,3,8757.66,2026-05-16 01:58:36.297214,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+995,3,3897.8,2026-05-16 23:30:36.301213,Flipkart,Delhi,20,NO,High-risk location
+837,3,12953.55,2026-05-17 03:16:36.300213,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+539,3,5542.21,2026-05-17 08:11:36.297214,Uber,Bangalore,0,NO,Normal Transaction
+447,3,6086.92,2026-05-17 22:46:36.296217,Flipkart,Mumbai,0,NO,Normal Transaction
+904,3,3682.28,2026-05-18 15:36:36.300213,Uber,Kolkata,0,NO,Normal Transaction
+7,3,14368.26,2026-05-19 16:05:36.272193,Uber,Delhi,20,NO,High-risk location
+887,3,12174.51,2026-05-20 22:15:36.300213,Uber,Bangalore,0,NO,Normal Transaction
+621,3,7111.01,2026-05-22 05:25:36.298213,Amazon,Bangalore,0,NO,Normal Transaction
+473,4,10190.34,2026-05-09 03:49:36.297214,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+916,4,12375.49,2026-05-09 04:10:36.300213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+174,4,5325.5,2026-05-11 13:10:36.273193,Uber,Bangalore,0,NO,Normal Transaction
+752,4,5497.39,2026-05-11 19:03:36.299213,ATM,Bangalore,20,NO,Suspicious merchant
+229,4,9573.62,2026-05-12 06:11:36.274190,Amazon,Mumbai,0,NO,Normal Transaction
+379,4,10975.32,2026-05-13 13:14:36.296217,Amazon,Bangalore,0,NO,Normal Transaction
+349,4,15003.81,2026-05-14 06:40:36.296217,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+813,4,8669.8,2026-05-14 17:37:36.299213,ATM,Mumbai,20,NO,Suspicious merchant
+757,4,16796.05,2026-05-14 21:29:36.299213,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+551,4,8061.69,2026-05-15 14:53:36.297214,Swiggy,Delhi,20,NO,High-risk location
+632,4,8384.68,2026-05-16 18:23:36.298213,Uber,Bangalore,0,NO,Normal Transaction
+220,4,18877.0,2026-05-17 22:22:36.274190,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+230,4,2221.44,2026-05-18 02:46:36.274190,Flipkart,Bangalore,25,NO,Night transaction
+864,4,15168.43,2026-05-18 13:43:36.300213,Flipkart,Kolkata,50,NO,High transaction amount
+719,4,2087.81,2026-05-18 15:00:36.299213,Swiggy,Delhi,20,NO,High-risk location
+2,4,8608.44,2026-05-18 23:08:36.272193,Uber,Bangalore,0,NO,Normal Transaction
+579,4,16385.82,2026-05-20 08:39:36.298213,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+633,4,10771.63,2026-05-21 13:35:36.298213,Uber,Bangalore,0,NO,Normal Transaction
+482,5,1498.95,2026-05-11 10:46:36.297214,Amazon,Delhi,20,NO,High-risk location
+15,5,7294.44,2026-05-11 18:07:36.272193,Amazon,Bangalore,0,NO,Normal Transaction
+562,5,5673.5,2026-05-11 21:17:36.297214,Uber,Delhi,20,NO,High-risk location
+322,5,10714.75,2026-05-12 22:52:36.295207,Swiggy,Kolkata,0,NO,Normal Transaction
+355,5,7926.55,2026-05-13 01:04:36.296217,Flipkart,Mumbai,25,NO,Night transaction
+615,5,2397.64,2026-05-13 12:09:36.298213,Amazon,Kolkata,0,NO,Normal Transaction
+145,5,12497.62,2026-05-13 16:52:36.273193,ATM,Mumbai,20,NO,Suspicious merchant
+231,5,16537.23,2026-05-14 05:55:36.274190,Uber,Bangalore,50,NO,High transaction amount
+310,5,11124.9,2026-05-14 14:58:36.274190,ATM,Bangalore,20,NO,Suspicious merchant
+751,5,1619.69,2026-05-14 21:34:36.299213,Flipkart,Mumbai,0,NO,Normal Transaction
+776,5,8612.93,2026-05-15 02:22:36.299213,Swiggy,Kolkata,25,NO,Night transaction
+354,5,693.07,2026-05-15 07:54:36.296217,Flipkart,Mumbai,0,NO,Normal Transaction
+419,5,4138.29,2026-05-15 21:04:36.296217,Flipkart,Kolkata,0,NO,Normal Transaction
+853,5,1745.96,2026-05-15 23:43:36.300213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+932,5,12684.47,2026-05-16 02:01:36.300213,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+806,5,17047.0,2026-05-16 08:44:36.299213,Amazon,Kolkata,50,NO,High transaction amount
+200,5,7362.17,2026-05-17 00:09:36.273193,Swiggy,Mumbai,25,NO,Night transaction
+942,5,4940.3,2026-05-19 08:12:36.300213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+774,5,6839.46,2026-05-19 13:18:36.299213,ATM,Kolkata,20,NO,Suspicious merchant
+880,5,8792.79,2026-05-20 20:38:36.300213,Amazon,Kolkata,0,NO,Normal Transaction
+392,6,1951.83,2026-05-08 19:07:36.296217,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+79,6,9011.66,2026-05-08 21:28:36.272193,Flipkart,Delhi,20,NO,High-risk location
+622,6,8716.7,2026-05-09 09:52:36.298213,Uber,Kolkata,0,NO,Normal Transaction
+235,6,16431.8,2026-05-10 02:40:36.274190,ATM,Kolkata,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+799,6,11370.17,2026-05-10 18:11:36.299213,Amazon,Bangalore,0,NO,Normal Transaction
+69,6,6647.1,2026-05-12 10:30:36.272193,Flipkart,Kolkata,0,NO,Normal Transaction
+299,6,12348.96,2026-05-12 15:03:36.274190,Swiggy,Mumbai,0,NO,Normal Transaction
+109,6,4716.17,2026-05-13 08:04:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+441,6,10812.15,2026-05-14 15:18:36.296217,Uber,Bangalore,0,NO,Normal Transaction
+645,6,1584.35,2026-05-14 15:19:36.298213,Uber,Kolkata,0,NO,Normal Transaction
+88,6,2383.97,2026-05-14 18:47:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+572,6,4670.35,2026-05-15 17:53:36.297214,Swiggy,Delhi,20,NO,High-risk location
+794,6,16548.11,2026-05-16 15:11:36.299213,Flipkart,Bangalore,50,NO,High transaction amount
+54,6,5044.31,2026-05-18 16:20:36.272193,Amazon,Delhi,20,NO,High-risk location
+651,6,19297.63,2026-05-19 19:13:36.298213,Amazon,Mumbai,50,NO,High transaction amount
+378,6,981.84,2026-05-20 09:07:36.296217,Uber,Mumbai,0,NO,Normal Transaction
+198,6,10240.91,2026-05-20 15:36:36.273193,ATM,Mumbai,20,NO,Suspicious merchant
+280,6,8543.75,2026-05-21 00:48:36.274190,ATM,Delhi,65,NO,"Night transaction, Suspicious merchant, High-risk location"
+459,6,13392.16,2026-05-21 03:31:36.297214,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+764,6,601.3,2026-05-22 08:27:36.299213,Swiggy,Delhi,20,NO,High-risk location
+800,7,13313.89,2026-05-09 12:27:36.299213,Uber,Delhi,20,NO,High-risk location
+769,7,9469.14,2026-05-10 00:36:36.299213,Flipkart,Mumbai,25,NO,Night transaction
+51,7,4481.86,2026-05-10 02:58:36.272193,Amazon,Bangalore,25,NO,Night transaction
+309,7,8910.39,2026-05-11 11:49:36.274190,Flipkart,Kolkata,0,NO,Normal Transaction
+826,7,19896.49,2026-05-11 13:49:36.300213,Uber,Mumbai,50,NO,High transaction amount
+388,7,16241.28,2026-05-11 19:48:36.296217,Swiggy,Bangalore,50,NO,High transaction amount
+934,7,19835.62,2026-05-11 20:42:36.300213,Uber,Kolkata,50,NO,High transaction amount
+250,7,657.37,2026-05-11 20:56:36.274190,Uber,Mumbai,0,NO,Normal Transaction
+31,7,12666.9,2026-05-12 13:35:36.272193,Uber,Bangalore,0,NO,Normal Transaction
+254,7,17144.84,2026-05-13 17:21:36.274190,Uber,Bangalore,50,NO,High transaction amount
+180,7,2179.96,2026-05-14 15:09:36.273193,Flipkart,Delhi,20,NO,High-risk location
+232,7,13415.17,2026-05-15 03:20:36.274190,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+936,7,13594.97,2026-05-16 04:43:36.300213,Uber,Kolkata,25,NO,Night transaction
+871,7,9031.32,2026-05-16 11:52:36.300213,ATM,Kolkata,20,NO,Suspicious merchant
+281,7,3705.52,2026-05-16 16:37:36.274190,Flipkart,Mumbai,0,NO,Normal Transaction
+878,7,11502.15,2026-05-16 17:13:36.300213,Swiggy,Mumbai,0,NO,Normal Transaction
+470,7,12352.85,2026-05-16 17:23:36.297214,Swiggy,Mumbai,0,NO,Normal Transaction
+683,7,12780.59,2026-05-17 11:45:36.298213,Uber,Mumbai,0,NO,Normal Transaction
+324,7,15411.14,2026-05-17 11:53:36.295207,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+684,7,15093.51,2026-05-17 16:20:36.298213,Swiggy,Delhi,70,NO,"High transaction amount, High-risk location"
+59,7,6501.92,2026-05-18 02:49:36.272193,Swiggy,Bangalore,25,NO,Night transaction
+867,7,19626.54,2026-05-18 10:23:36.300213,Uber,Mumbai,50,NO,High transaction amount
+40,7,769.15,2026-05-18 16:16:36.272193,Swiggy,Bangalore,0,NO,Normal Transaction
+831,7,11812.57,2026-05-18 16:44:36.300213,Flipkart,Kolkata,0,NO,Normal Transaction
+729,7,9510.36,2026-05-19 22:23:36.299213,Amazon,Mumbai,0,NO,Normal Transaction
+316,7,9281.5,2026-05-20 11:45:36.295207,Swiggy,Kolkata,0,NO,Normal Transaction
+885,7,3353.18,2026-05-20 23:30:36.300213,Uber,Kolkata,0,NO,Normal Transaction
+516,7,9399.1,2026-05-22 09:25:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+361,8,19429.04,2026-05-08 20:18:36.296217,Amazon,Kolkata,50,NO,High transaction amount
+846,8,418.13,2026-05-09 08:29:36.300213,Flipkart,Kolkata,0,NO,Normal Transaction
+821,8,10754.4,2026-05-11 13:58:36.300213,Swiggy,Bangalore,0,NO,Normal Transaction
+670,8,5809.07,2026-05-12 05:31:36.298213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+744,8,574.66,2026-05-13 00:24:36.299213,Swiggy,Kolkata,25,NO,Night transaction
+881,8,11860.45,2026-05-13 05:31:36.300213,Uber,Delhi,20,NO,High-risk location
+715,8,8448.72,2026-05-13 12:37:36.299213,ATM,Kolkata,20,NO,Suspicious merchant
+188,8,17188.95,2026-05-14 00:26:36.273193,Amazon,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+456,8,18480.92,2026-05-14 19:35:36.297214,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+865,8,7913.61,2026-05-14 23:15:36.300213,ATM,Kolkata,20,NO,Suspicious merchant
+115,8,10095.41,2026-05-15 02:29:36.273193,Flipkart,Kolkata,25,NO,Night transaction
+765,8,18869.3,2026-05-15 02:38:36.299213,Flipkart,Kolkata,75,NO,"High transaction amount, Night transaction"
+760,8,17655.96,2026-05-17 01:37:36.299213,Flipkart,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+455,8,10762.9,2026-05-17 09:39:36.297214,Uber,Delhi,20,NO,High-risk location
+165,8,877.98,2026-05-18 11:30:36.273193,Flipkart,Bangalore,0,NO,Normal Transaction
+709,8,10634.73,2026-05-19 03:41:36.299213,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+511,8,7973.12,2026-05-19 05:00:36.297214,Amazon,Bangalore,0,NO,Normal Transaction
+604,8,5910.31,2026-05-19 13:54:36.298213,Uber,Delhi,20,NO,High-risk location
+100,8,15252.03,2026-05-20 11:06:36.273193,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+847,9,11617.45,2026-05-09 03:57:36.300213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+557,9,4101.41,2026-05-09 12:48:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+981,9,11317.2,2026-05-09 17:33:36.301213,Swiggy,Kolkata,0,NO,Normal Transaction
+449,9,3948.55,2026-05-11 01:03:36.296217,Flipkart,Mumbai,25,NO,Night transaction
+411,9,8787.88,2026-05-11 02:47:36.296217,Uber,Bangalore,25,NO,Night transaction
+362,9,295.38,2026-05-11 04:07:36.296217,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+547,9,19474.26,2026-05-11 17:59:36.297214,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+540,9,8051.2,2026-05-12 00:31:36.297214,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+273,9,13940.49,2026-05-12 10:41:36.274190,Uber,Delhi,20,NO,High-risk location
+566,9,19602.0,2026-05-12 21:30:36.297214,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+689,9,16263.55,2026-05-13 14:47:36.298213,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+29,9,10445.0,2026-05-13 23:35:36.272193,Flipkart,Mumbai,0,NO,Normal Transaction
+619,9,19295.17,2026-05-14 03:49:36.298213,ATM,Bangalore,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+25,9,11026.79,2026-05-14 11:31:36.272193,Swiggy,Delhi,20,NO,High-risk location
+179,9,5936.72,2026-05-14 20:54:36.273193,Flipkart,Mumbai,0,NO,Normal Transaction
+330,9,3072.29,2026-05-15 19:34:36.296217,Flipkart,Mumbai,0,NO,Normal Transaction
+574,9,10303.37,2026-05-15 22:37:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+809,9,17305.0,2026-05-16 01:22:36.299213,Swiggy,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+487,9,11925.55,2026-05-16 07:30:36.297214,Amazon,Mumbai,0,NO,Normal Transaction
+304,9,13305.17,2026-05-16 14:28:36.274190,Swiggy,Bangalore,0,NO,Normal Transaction
+226,9,1926.86,2026-05-17 01:19:36.274190,Uber,Bangalore,25,NO,Night transaction
+21,9,1162.73,2026-05-19 12:22:36.272193,Uber,Delhi,20,NO,High-risk location
+598,9,8883.32,2026-05-21 19:09:36.298213,Uber,Mumbai,0,NO,Normal Transaction
+28,10,3513.74,2026-05-09 03:37:36.272193,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+444,10,16804.52,2026-05-09 20:51:36.296217,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+656,10,10999.52,2026-05-10 17:55:36.298213,Uber,Mumbai,0,NO,Normal Transaction
+927,10,18024.52,2026-05-11 01:22:36.300213,Amazon,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+211,10,4428.32,2026-05-12 00:45:36.273193,Flipkart,Kolkata,25,NO,Night transaction
+117,10,9755.76,2026-05-12 06:44:36.273193,ATM,Bangalore,20,NO,Suspicious merchant
+75,10,17897.91,2026-05-12 17:32:36.272193,Uber,Kolkata,50,NO,High transaction amount
+228,10,7298.36,2026-05-13 02:25:36.274190,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+34,10,8625.56,2026-05-13 08:47:36.272193,Flipkart,Kolkata,0,NO,Normal Transaction
+525,10,5363.03,2026-05-13 14:23:36.297214,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+71,10,10606.93,2026-05-13 14:44:36.272193,Flipkart,Delhi,20,NO,High-risk location
+805,10,5658.86,2026-05-14 10:26:36.299213,Amazon,Delhi,20,NO,High-risk location
+534,10,999.1,2026-05-16 01:58:36.297214,Amazon,Bangalore,25,NO,Night transaction
+974,10,17500.53,2026-05-18 10:23:36.301213,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+206,10,10392.31,2026-05-19 12:00:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+745,10,12118.79,2026-05-19 17:02:36.299213,Amazon,Bangalore,0,NO,Normal Transaction
+337,10,10845.04,2026-05-21 15:22:36.296217,ATM,Bangalore,20,NO,Suspicious merchant
+320,11,867.56,2026-05-08 19:42:36.295207,Swiggy,Mumbai,0,NO,Normal Transaction
+385,11,16895.61,2026-05-09 09:29:36.296217,Flipkart,Kolkata,50,NO,High transaction amount
+635,11,10494.27,2026-05-09 12:23:36.298213,Amazon,Delhi,20,NO,High-risk location
+777,11,6154.6,2026-05-09 17:16:36.299213,Swiggy,Kolkata,0,NO,Normal Transaction
+783,11,14591.5,2026-05-10 10:58:36.299213,Flipkart,Mumbai,0,NO,Normal Transaction
+844,11,11969.57,2026-05-10 20:15:36.300213,Uber,Kolkata,0,NO,Normal Transaction
+631,11,6541.13,2026-05-10 21:39:36.298213,Uber,Kolkata,0,NO,Normal Transaction
+81,11,11571.38,2026-05-10 21:42:36.272193,Amazon,Mumbai,0,NO,Normal Transaction
+82,11,9903.98,2026-05-12 04:01:36.272193,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+835,11,19398.8,2026-05-12 04:02:36.300213,ATM,Delhi,115,YES,"High transaction amount, Night transaction, Suspicious merchant, High-risk location"
+872,11,19948.9,2026-05-12 12:07:36.300213,Swiggy,Delhi,70,NO,"High transaction amount, High-risk location"
+472,11,13136.13,2026-05-14 02:38:36.297214,Swiggy,Kolkata,25,NO,Night transaction
+132,11,1845.13,2026-05-14 03:35:36.273193,Flipkart,Bangalore,25,NO,Night transaction
+741,11,9363.48,2026-05-14 07:08:36.299213,Uber,Delhi,20,NO,High-risk location
+451,11,4134.94,2026-05-14 11:20:36.296217,Flipkart,Bangalore,0,NO,Normal Transaction
+275,11,7938.02,2026-05-14 19:50:36.274190,Uber,Delhi,20,NO,High-risk location
+452,11,1174.65,2026-05-16 17:13:36.296217,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+685,11,3322.9,2026-05-18 15:34:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+606,11,10989.51,2026-05-19 07:43:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+679,11,9941.95,2026-05-21 01:25:36.298213,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+341,11,1190.6,2026-05-21 11:42:36.296217,Uber,Mumbai,0,NO,Normal Transaction
+426,12,10013.73,2026-05-08 21:47:36.296217,Amazon,Delhi,20,NO,High-risk location
+23,12,6870.64,2026-05-10 11:17:36.272193,Uber,Kolkata,0,NO,Normal Transaction
+964,12,5980.09,2026-05-11 00:32:36.301213,Swiggy,Kolkata,25,NO,Night transaction
+714,12,790.84,2026-05-11 09:17:36.299213,Uber,Delhi,20,NO,High-risk location
+891,12,17389.93,2026-05-11 13:07:36.300213,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+807,12,6984.05,2026-05-12 07:54:36.299213,ATM,Mumbai,20,NO,Suspicious merchant
+823,12,8398.92,2026-05-12 09:23:36.300213,Swiggy,Mumbai,0,NO,Normal Transaction
+815,12,15941.51,2026-05-12 11:58:36.299213,Amazon,Kolkata,50,NO,High transaction amount
+758,12,10225.85,2026-05-12 14:34:36.299213,Swiggy,Bangalore,0,NO,Normal Transaction
+484,12,4535.49,2026-05-13 08:17:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+414,12,17316.58,2026-05-14 00:12:36.296217,Uber,Bangalore,75,NO,"High transaction amount, Night transaction"
+393,12,13746.39,2026-05-14 07:08:36.296217,Uber,Delhi,20,NO,High-risk location
+67,12,15951.28,2026-05-16 23:59:36.272193,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+768,12,5838.08,2026-05-17 08:26:36.299213,ATM,Kolkata,20,NO,Suspicious merchant
+237,12,14450.17,2026-05-17 15:43:36.274190,ATM,Mumbai,20,NO,Suspicious merchant
+476,12,16849.42,2026-05-18 02:33:36.297214,Uber,Kolkata,75,NO,"High transaction amount, Night transaction"
+994,12,9664.25,2026-05-18 07:58:36.301213,Amazon,Delhi,20,NO,High-risk location
+504,12,18896.65,2026-05-19 00:27:36.297214,Swiggy,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+518,12,8579.1,2026-05-19 23:19:36.297214,Flipkart,Bangalore,0,NO,Normal Transaction
+728,12,11308.23,2026-05-20 02:03:36.299213,Flipkart,Kolkata,25,NO,Night transaction
+53,12,6926.4,2026-05-20 05:00:36.272193,Swiggy,Kolkata,0,NO,Normal Transaction
+647,12,18575.19,2026-05-20 13:48:36.298213,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+541,12,5790.41,2026-05-20 23:46:36.297214,Amazon,Kolkata,0,NO,Normal Transaction
+563,12,17167.87,2026-05-21 18:11:36.297214,Swiggy,Kolkata,50,NO,High transaction amount
+127,12,16700.71,2026-05-22 00:52:36.273193,Swiggy,Mumbai,75,NO,"High transaction amount, Night transaction"
+477,13,7853.67,2026-05-09 02:02:36.297214,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+782,13,8779.38,2026-05-10 19:44:36.299213,ATM,Mumbai,20,NO,Suspicious merchant
+680,13,866.24,2026-05-11 05:44:36.298213,Flipkart,Delhi,20,NO,High-risk location
+182,13,15234.55,2026-05-11 15:24:36.273193,Amazon,Bangalore,50,NO,High transaction amount
+406,13,13619.7,2026-05-11 22:06:36.296217,Swiggy,Bangalore,0,NO,Normal Transaction
+326,13,6940.66,2026-05-13 10:37:36.295207,ATM,Mumbai,20,NO,Suspicious merchant
+903,13,11029.1,2026-05-14 12:29:36.300213,Amazon,Kolkata,0,NO,Normal Transaction
+965,13,339.63,2026-05-14 13:19:36.301213,ATM,Mumbai,20,NO,Suspicious merchant
+113,13,10854.66,2026-05-14 16:06:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+223,13,6535.25,2026-05-14 22:16:36.274190,Swiggy,Kolkata,0,NO,Normal Transaction
+197,13,13484.83,2026-05-15 20:06:36.273193,Amazon,Delhi,20,NO,High-risk location
+699,13,6094.22,2026-05-16 18:34:36.298213,Flipkart,Delhi,20,NO,High-risk location
+35,13,13248.06,2026-05-16 23:18:36.272193,Amazon,Delhi,20,NO,High-risk location
+896,13,15471.64,2026-05-18 00:35:36.300213,Uber,Kolkata,75,NO,"High transaction amount, Night transaction"
+587,13,14086.34,2026-05-18 06:05:36.298213,Amazon,Mumbai,0,NO,Normal Transaction
+588,13,19485.93,2026-05-18 08:32:36.298213,Flipkart,Mumbai,50,NO,High transaction amount
+858,13,16638.93,2026-05-19 09:50:36.300213,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+462,13,4921.47,2026-05-19 21:35:36.297214,Flipkart,Kolkata,0,NO,Normal Transaction
+446,13,14671.12,2026-05-20 03:10:36.296217,Amazon,Kolkata,25,NO,Night transaction
+753,13,16867.67,2026-05-20 03:40:36.299213,Amazon,Bangalore,75,NO,"High transaction amount, Night transaction"
+155,13,3828.75,2026-05-20 09:50:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+987,13,9434.43,2026-05-20 17:45:36.301213,ATM,Mumbai,20,NO,Suspicious merchant
+242,13,16715.48,2026-05-20 18:38:36.274190,Flipkart,Mumbai,50,NO,High transaction amount
+522,13,4292.25,2026-05-20 21:45:36.297214,Flipkart,Kolkata,0,NO,Normal Transaction
+608,13,13021.82,2026-05-20 21:47:36.298213,Swiggy,Mumbai,0,NO,Normal Transaction
+737,13,1467.5,2026-05-21 06:34:36.299213,Swiggy,Bangalore,0,NO,Normal Transaction
+45,13,5559.92,2026-05-22 06:25:36.272193,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+415,14,19520.56,2026-05-09 01:44:36.296217,Uber,Mumbai,75,NO,"High transaction amount, Night transaction"
+822,14,6438.55,2026-05-09 05:30:36.300213,Uber,Kolkata,0,NO,Normal Transaction
+653,14,3423.83,2026-05-09 11:06:36.298213,Amazon,Delhi,20,NO,High-risk location
+761,14,14594.99,2026-05-09 19:34:36.299213,Swiggy,Mumbai,0,NO,Normal Transaction
+862,14,11206.85,2026-05-11 04:52:36.300213,Swiggy,Mumbai,25,NO,Night transaction
+416,14,527.24,2026-05-13 19:14:36.296217,Uber,Bangalore,0,NO,Normal Transaction
+1,14,12230.45,2026-05-14 00:01:36.272193,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+497,14,497.78,2026-05-14 12:53:36.297214,Flipkart,Bangalore,0,NO,Normal Transaction
+933,14,9345.34,2026-05-14 15:43:36.300213,Swiggy,Delhi,20,NO,High-risk location
+122,14,11685.91,2026-05-15 11:09:36.273193,Flipkart,Delhi,20,NO,High-risk location
+12,14,16337.27,2026-05-16 06:54:36.272193,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+877,14,17241.32,2026-05-16 23:34:36.300213,Swiggy,Kolkata,50,NO,High transaction amount
+577,14,19057.94,2026-05-17 02:08:36.297214,ATM,Delhi,115,YES,"High transaction amount, Night transaction, Suspicious merchant, High-risk location"
+72,14,4584.07,2026-05-17 08:50:36.272193,ATM,Bangalore,20,NO,Suspicious merchant
+39,14,8320.0,2026-05-17 21:12:36.272193,Amazon,Mumbai,0,NO,Normal Transaction
+24,14,14052.0,2026-05-18 07:39:36.272193,Uber,Bangalore,0,NO,Normal Transaction
+371,14,11474.65,2026-05-18 22:51:36.296217,Amazon,Delhi,20,NO,High-risk location
+266,14,12132.57,2026-05-19 23:18:36.274190,ATM,Mumbai,20,NO,Suspicious merchant
+372,14,6802.51,2026-05-20 19:38:36.296217,ATM,Mumbai,20,NO,Suspicious merchant
+57,15,15410.61,2026-05-08 23:10:36.272193,Uber,Kolkata,50,NO,High transaction amount
+478,15,16745.66,2026-05-09 15:39:36.297214,Amazon,Bangalore,50,NO,High transaction amount
+554,15,15848.79,2026-05-10 03:16:36.297214,Swiggy,Kolkata,75,NO,"High transaction amount, Night transaction"
+163,15,3671.96,2026-05-10 11:58:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+902,15,8749.06,2026-05-11 23:43:36.300213,ATM,Kolkata,20,NO,Suspicious merchant
+900,15,2474.28,2026-05-12 16:23:36.300213,ATM,Mumbai,20,NO,Suspicious merchant
+594,15,18114.56,2026-05-13 09:14:36.298213,Swiggy,Kolkata,50,NO,High transaction amount
+222,15,2354.06,2026-05-13 18:06:36.274190,Amazon,Delhi,20,NO,High-risk location
+94,15,9801.09,2026-05-14 15:55:36.273193,Flipkart,Bangalore,0,NO,Normal Transaction
+590,15,4732.66,2026-05-16 23:36:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+204,15,16777.56,2026-05-17 05:58:36.273193,Uber,Bangalore,50,NO,High transaction amount
+123,15,11084.17,2026-05-17 10:21:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+289,15,18967.71,2026-05-17 19:25:36.274190,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+787,15,13108.09,2026-05-18 13:51:36.299213,ATM,Kolkata,20,NO,Suspicious merchant
+376,15,11463.08,2026-05-18 17:31:36.296217,Uber,Mumbai,0,NO,Normal Transaction
+521,15,17117.74,2026-05-19 07:34:36.297214,Amazon,Kolkata,50,NO,High transaction amount
+73,15,11201.71,2026-05-20 16:44:36.272193,ATM,Bangalore,20,NO,Suspicious merchant
+687,15,17164.83,2026-05-20 21:40:36.298213,Amazon,Bangalore,50,NO,High transaction amount
+955,15,16999.43,2026-05-22 00:23:36.301213,Swiggy,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+463,16,15153.04,2026-05-09 06:01:36.297214,Swiggy,Delhi,70,NO,"High transaction amount, High-risk location"
+284,16,19550.97,2026-05-09 14:02:36.274190,Swiggy,Bangalore,50,NO,High transaction amount
+427,16,10130.59,2026-05-10 03:52:36.296217,Swiggy,Bangalore,25,NO,Night transaction
+957,16,10913.54,2026-05-10 05:52:36.301213,Flipkart,Bangalore,0,NO,Normal Transaction
+875,16,12528.25,2026-05-11 02:10:36.300213,Flipkart,Bangalore,25,NO,Night transaction
+669,16,18820.8,2026-05-12 23:14:36.298213,Uber,Kolkata,50,NO,High transaction amount
+671,16,8294.12,2026-05-14 18:58:36.298213,ATM,Mumbai,20,NO,Suspicious merchant
+702,16,6939.08,2026-05-14 22:53:36.299213,Amazon,Bangalore,0,NO,Normal Transaction
+747,16,3526.96,2026-05-15 06:56:36.299213,Swiggy,Delhi,20,NO,High-risk location
+318,16,16862.6,2026-05-15 14:01:36.295207,Swiggy,Mumbai,50,NO,High transaction amount
+500,16,12480.76,2026-05-16 22:34:36.297214,Uber,Kolkata,0,NO,Normal Transaction
+203,16,19812.31,2026-05-17 10:36:36.273193,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+395,16,8247.93,2026-05-18 11:17:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+506,16,13993.73,2026-05-18 13:05:36.297214,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+347,16,6010.91,2026-05-19 05:08:36.296217,Uber,Delhi,20,NO,High-risk location
+560,16,10984.27,2026-05-20 02:40:36.297214,Amazon,Mumbai,25,NO,Night transaction
+170,16,8174.28,2026-05-20 06:47:36.273193,Flipkart,Kolkata,0,NO,Normal Transaction
+884,16,4986.4,2026-05-20 11:13:36.300213,Uber,Delhi,20,NO,High-risk location
+505,16,7721.44,2026-05-21 01:31:36.297214,Flipkart,Kolkata,25,NO,Night transaction
+921,16,16420.59,2026-05-21 03:05:36.300213,Flipkart,Kolkata,75,NO,"High transaction amount, Night transaction"
+868,16,18859.34,2026-05-21 10:02:36.300213,Swiggy,Kolkata,50,NO,High transaction amount
+440,17,3165.31,2026-05-08 15:17:36.296217,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+490,17,8234.72,2026-05-09 06:37:36.297214,Swiggy,Kolkata,0,NO,Normal Transaction
+663,17,9829.77,2026-05-10 23:00:36.298213,Amazon,Bangalore,0,NO,Normal Transaction
+474,17,4089.14,2026-05-11 03:49:36.297214,ATM,Bangalore,45,NO,"Night transaction, Suspicious merchant"
+202,17,19419.43,2026-05-12 21:05:36.273193,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+929,17,4667.0,2026-05-12 21:10:36.300213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+382,17,13821.27,2026-05-14 01:06:36.296217,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+798,17,5394.7,2026-05-16 03:57:36.299213,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+972,17,17223.81,2026-05-16 09:00:36.301213,Amazon,Mumbai,50,NO,High transaction amount
+475,17,13141.48,2026-05-18 03:42:36.297214,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+991,17,8510.01,2026-05-18 21:50:36.301213,Swiggy,Delhi,20,NO,High-risk location
+265,17,825.63,2026-05-19 01:32:36.274190,ATM,Bangalore,45,NO,"Night transaction, Suspicious merchant"
+548,17,8494.96,2026-05-19 05:17:36.297214,Swiggy,Bangalore,0,NO,Normal Transaction
+802,17,13949.59,2026-05-19 08:47:36.299213,Uber,Kolkata,0,NO,Normal Transaction
+423,17,18720.66,2026-05-20 09:26:36.296217,Amazon,Bangalore,50,NO,High transaction amount
+217,17,11410.8,2026-05-20 11:49:36.274190,Swiggy,Bangalore,0,NO,Normal Transaction
+558,17,4629.24,2026-05-21 06:32:36.297214,Amazon,Kolkata,0,NO,Normal Transaction
+975,17,5953.5,2026-05-21 12:34:36.301213,Flipkart,Kolkata,0,NO,Normal Transaction
+781,17,19098.56,2026-05-21 16:30:36.299213,Swiggy,Mumbai,50,NO,High transaction amount
+804,17,5847.22,2026-05-21 23:10:36.299213,Uber,Delhi,20,NO,High-risk location
+486,17,7772.16,2026-05-22 01:11:36.297214,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+10,17,3993.8,2026-05-22 04:50:36.272193,Flipkart,Kolkata,25,NO,Night transaction
+791,18,3012.12,2026-05-08 15:27:36.299213,Uber,Delhi,20,NO,High-risk location
+260,18,2761.08,2026-05-08 17:10:36.274190,Uber,Delhi,20,NO,High-risk location
+255,18,10355.93,2026-05-08 22:15:36.274190,Amazon,Mumbai,0,NO,Normal Transaction
+503,18,8640.37,2026-05-10 22:01:36.297214,Uber,Kolkata,0,NO,Normal Transaction
+977,18,10028.55,2026-05-12 06:27:36.301213,ATM,Mumbai,20,NO,Suspicious merchant
+630,18,14059.72,2026-05-12 11:58:36.298213,Uber,Delhi,20,NO,High-risk location
+334,18,10432.49,2026-05-12 18:13:36.296217,ATM,Bangalore,20,NO,Suspicious merchant
+351,18,12113.69,2026-05-12 18:19:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+439,18,5497.52,2026-05-12 18:26:36.296217,Amazon,Bangalore,0,NO,Normal Transaction
+48,18,448.06,2026-05-13 01:34:36.272193,Amazon,Bangalore,25,NO,Night transaction
+498,18,9349.74,2026-05-13 23:01:36.297214,ATM,Kolkata,20,NO,Suspicious merchant
+218,18,19854.35,2026-05-14 11:05:36.274190,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+928,18,1087.92,2026-05-14 18:47:36.300213,Amazon,Delhi,20,NO,High-risk location
+718,18,10407.96,2026-05-15 03:12:36.299213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+77,18,4806.91,2026-05-15 09:23:36.272193,Uber,Mumbai,0,NO,Normal Transaction
+276,18,6397.0,2026-05-15 17:19:36.274190,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+98,18,8240.25,2026-05-16 01:13:36.273193,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+644,18,12262.54,2026-05-16 06:39:36.298213,ATM,Bangalore,20,NO,Suspicious merchant
+20,18,1261.34,2026-05-16 07:37:36.272193,Uber,Mumbai,0,NO,Normal Transaction
+905,18,17707.36,2026-05-17 08:30:36.300213,Uber,Kolkata,50,NO,High transaction amount
+634,18,2163.73,2026-05-17 12:45:36.298213,Swiggy,Mumbai,0,NO,Normal Transaction
+141,18,13987.44,2026-05-18 05:56:36.273193,ATM,Kolkata,20,NO,Suspicious merchant
+576,18,9312.87,2026-05-19 14:18:36.297214,Swiggy,Bangalore,0,NO,Normal Transaction
+617,18,19720.42,2026-05-20 12:17:36.298213,Flipkart,Kolkata,50,NO,High transaction amount
+917,18,9904.59,2026-05-20 17:25:36.300213,Uber,Bangalore,0,NO,Normal Transaction
+189,18,19755.45,2026-05-20 20:28:36.273193,Uber,Bangalore,50,NO,High transaction amount
+268,18,10614.67,2026-05-21 01:38:36.274190,Swiggy,Mumbai,25,NO,Night transaction
+499,18,3949.84,2026-05-22 02:02:36.297214,ATM,Delhi,65,NO,"Night transaction, Suspicious merchant, High-risk location"
+152,19,8375.96,2026-05-08 18:03:36.273193,Swiggy,Bangalore,0,NO,Normal Transaction
+14,19,16926.33,2026-05-08 20:15:36.272193,Flipkart,Mumbai,50,NO,High transaction amount
+536,19,19685.18,2026-05-09 15:54:36.297214,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+464,19,14801.48,2026-05-10 07:04:36.297214,ATM,Bangalore,20,NO,Suspicious merchant
+569,19,4548.14,2026-05-10 15:24:36.297214,Swiggy,Kolkata,0,NO,Normal Transaction
+333,19,13116.05,2026-05-11 00:36:36.296217,Amazon,Mumbai,25,NO,Night transaction
+561,19,254.45,2026-05-11 09:04:36.297214,Uber,Kolkata,0,NO,Normal Transaction
+9,19,4502.6,2026-05-11 22:37:36.272193,Swiggy,Delhi,20,NO,High-risk location
+357,19,1868.64,2026-05-11 22:56:36.296217,Uber,Bangalore,0,NO,Normal Transaction
+258,19,11721.12,2026-05-13 03:41:36.274190,Uber,Bangalore,25,NO,Night transaction
+515,19,12040.13,2026-05-13 16:08:36.297214,Flipkart,Mumbai,0,NO,Normal Transaction
+883,19,4609.95,2026-05-14 04:26:36.300213,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+125,19,17081.04,2026-05-14 09:52:36.273193,Uber,Mumbai,50,NO,High transaction amount
+359,19,18176.13,2026-05-19 02:02:36.296217,ATM,Kolkata,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+811,19,16467.68,2026-05-19 08:19:36.299213,Amazon,Bangalore,50,NO,High transaction amount
+375,19,14839.42,2026-05-19 21:06:36.296217,ATM,Mumbai,20,NO,Suspicious merchant
+63,19,12228.06,2026-05-19 22:53:36.272193,Uber,Bangalore,0,NO,Normal Transaction
+703,19,1300.46,2026-05-20 15:54:36.299213,ATM,Bangalore,20,NO,Suspicious merchant
+83,19,9863.12,2026-05-20 17:58:36.272193,Uber,Kolkata,0,NO,Normal Transaction
+639,19,5198.74,2026-05-20 19:22:36.298213,Uber,Delhi,20,NO,High-risk location
+166,19,17667.69,2026-05-21 20:30:36.273193,Amazon,Bangalore,50,NO,High transaction amount
+820,20,5757.31,2026-05-09 11:44:36.299213,Flipkart,Kolkata,0,NO,Normal Transaction
+491,20,111.2,2026-05-10 03:56:36.297214,Amazon,Mumbai,25,NO,Night transaction
+984,20,14277.84,2026-05-10 20:30:36.301213,Swiggy,Delhi,20,NO,High-risk location
+313,20,10778.15,2026-05-11 10:02:36.295207,Flipkart,Kolkata,0,NO,Normal Transaction
+581,20,8893.97,2026-05-13 01:32:36.298213,Amazon,Bangalore,25,NO,Night transaction
+914,20,9647.85,2026-05-14 04:25:36.300213,Uber,Mumbai,25,NO,Night transaction
+356,20,18988.55,2026-05-14 10:48:36.296217,Amazon,Bangalore,50,NO,High transaction amount
+103,20,5734.21,2026-05-14 14:34:36.273193,Uber,Delhi,20,NO,High-risk location
+602,20,1597.79,2026-05-14 17:32:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+450,20,12032.56,2026-05-14 19:00:36.296217,Amazon,Bangalore,0,NO,Normal Transaction
+913,20,8073.42,2026-05-15 03:12:36.300213,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+437,20,19635.17,2026-05-15 07:48:36.296217,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+5,20,3366.25,2026-05-16 01:37:36.272193,Uber,Mumbai,25,NO,Night transaction
+403,20,19248.74,2026-05-17 12:36:36.296217,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+489,20,18992.17,2026-05-17 17:18:36.297214,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+922,20,18655.92,2026-05-19 09:01:36.300213,Flipkart,Mumbai,50,NO,High transaction amount
+261,20,19094.76,2026-05-20 14:39:36.274190,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+246,20,7475.65,2026-05-21 01:28:36.274190,Uber,Kolkata,25,NO,Night transaction
+321,20,1230.03,2026-05-21 15:25:36.295207,Amazon,Bangalore,0,NO,Normal Transaction
+286,20,11095.86,2026-05-21 20:18:36.274190,Swiggy,Mumbai,0,NO,Normal Transaction
+773,20,13916.64,2026-05-22 03:09:36.299213,Flipkart,Bangalore,25,NO,Night transaction
+33,21,1092.33,2026-05-09 09:41:36.272193,Uber,Kolkata,0,NO,Normal Transaction
+52,21,9629.53,2026-05-09 19:39:36.272193,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+272,21,15088.82,2026-05-11 10:33:36.274190,Flipkart,Kolkata,50,NO,High transaction amount
+618,21,7137.41,2026-05-12 15:50:36.298213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+907,21,15214.1,2026-05-12 15:58:36.300213,Uber,Mumbai,50,NO,High transaction amount
+282,21,18814.79,2026-05-12 20:43:36.274190,Amazon,Kolkata,50,NO,High transaction amount
+538,21,241.06,2026-05-13 01:33:36.297214,Flipkart,Kolkata,25,NO,Night transaction
+573,21,15897.64,2026-05-13 07:58:36.297214,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+890,21,16763.65,2026-05-14 01:44:36.300213,Amazon,Kolkata,75,NO,"High transaction amount, Night transaction"
+86,21,656.46,2026-05-14 04:37:36.272193,Swiggy,Bangalore,25,NO,Night transaction
+58,21,191.75,2026-05-16 13:19:36.272193,ATM,Mumbai,20,NO,Suspicious merchant
+665,21,3584.86,2026-05-16 18:19:36.298213,Amazon,Bangalore,0,NO,Normal Transaction
+350,21,6350.47,2026-05-17 10:09:36.296217,Flipkart,Bangalore,0,NO,Normal Transaction
+360,21,1819.57,2026-05-17 15:11:36.296217,Amazon,Delhi,20,NO,High-risk location
+287,21,4389.18,2026-05-18 05:40:36.274190,Swiggy,Kolkata,0,NO,Normal Transaction
+734,21,15423.61,2026-05-18 12:24:36.299213,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+583,21,4917.41,2026-05-18 13:54:36.298213,Uber,Delhi,20,NO,High-risk location
+704,21,7207.94,2026-05-19 19:18:36.299213,Uber,Bangalore,0,NO,Normal Transaction
+693,21,17848.19,2026-05-20 19:25:36.298213,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+336,21,18782.71,2026-05-21 06:19:36.296217,Flipkart,Kolkata,50,NO,High transaction amount
+780,21,3579.91,2026-05-21 19:00:36.299213,ATM,Mumbai,20,NO,Suspicious merchant
+580,21,865.98,2026-05-22 06:47:36.298213,Swiggy,Kolkata,0,NO,Normal Transaction
+162,21,2807.59,2026-05-22 07:51:36.273193,Swiggy,Mumbai,0,NO,Normal Transaction
+263,22,17133.66,2026-05-08 21:21:36.274190,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+398,22,4501.48,2026-05-08 23:46:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+763,22,13935.45,2026-05-09 05:05:36.299213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+605,22,763.47,2026-05-09 23:55:36.298213,ATM,Mumbai,20,NO,Suspicious merchant
+717,22,6792.42,2026-05-10 05:17:36.299213,Amazon,Kolkata,0,NO,Normal Transaction
+417,22,13895.95,2026-05-10 22:39:36.296217,Swiggy,Mumbai,0,NO,Normal Transaction
+852,22,3330.71,2026-05-11 08:18:36.300213,Uber,Delhi,20,NO,High-risk location
+940,22,19228.0,2026-05-11 15:26:36.300213,Swiggy,Delhi,70,NO,"High transaction amount, High-risk location"
+101,22,16701.33,2026-05-12 13:44:36.273193,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+870,22,16128.54,2026-05-13 12:05:36.300213,Flipkart,Mumbai,50,NO,High transaction amount
+970,22,14548.24,2026-05-16 09:54:36.301213,Uber,Mumbai,0,NO,Normal Transaction
+582,22,19804.39,2026-05-16 14:44:36.298213,Uber,Bangalore,50,NO,High transaction amount
+60,22,1267.81,2026-05-16 15:32:36.272193,Uber,Kolkata,0,NO,Normal Transaction
+542,22,9578.97,2026-05-17 03:56:36.297214,Flipkart,Mumbai,25,NO,Night transaction
+208,22,10904.73,2026-05-17 10:31:36.273193,ATM,Kolkata,20,NO,Suspicious merchant
+76,22,564.54,2026-05-18 01:59:36.272193,Flipkart,Mumbai,25,NO,Night transaction
+649,22,5837.82,2026-05-18 12:06:36.298213,Swiggy,Kolkata,0,NO,Normal Transaction
+627,22,1452.72,2026-05-20 03:22:36.298213,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+387,22,18203.23,2026-05-21 05:39:36.296217,Flipkart,Mumbai,50,NO,High transaction amount
+754,22,19285.71,2026-05-21 11:47:36.299213,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+565,22,3942.83,2026-05-21 17:20:36.297214,Amazon,Mumbai,0,NO,Normal Transaction
+140,22,3105.06,2026-05-21 21:18:36.273193,ATM,Mumbai,20,NO,Suspicious merchant
+549,23,18889.0,2026-05-09 02:08:36.297214,ATM,Delhi,115,YES,"High transaction amount, Night transaction, Suspicious merchant, High-risk location"
+742,23,4913.8,2026-05-09 23:40:36.299213,Uber,Bangalore,0,NO,Normal Transaction
+302,23,1363.61,2026-05-10 16:03:36.274190,Swiggy,Delhi,20,NO,High-risk location
+909,23,9375.44,2026-05-12 00:48:36.300213,Flipkart,Mumbai,25,NO,Night transaction
+116,23,9474.12,2026-05-13 09:14:36.273193,Swiggy,Bangalore,0,NO,Normal Transaction
+915,23,7330.34,2026-05-15 00:06:36.300213,Uber,Mumbai,25,NO,Night transaction
+726,23,17283.48,2026-05-15 22:20:36.299213,Flipkart,Mumbai,50,NO,High transaction amount
+705,23,3728.63,2026-05-16 11:18:36.299213,Amazon,Delhi,20,NO,High-risk location
+797,23,13914.0,2026-05-17 07:18:36.299213,ATM,Kolkata,20,NO,Suspicious merchant
+725,23,8948.51,2026-05-18 13:39:36.299213,Amazon,Delhi,20,NO,High-risk location
+937,23,2961.44,2026-05-19 11:18:36.300213,Swiggy,Delhi,20,NO,High-risk location
+271,23,12880.06,2026-05-21 13:12:36.274190,ATM,Mumbai,20,NO,Suspicious merchant
+314,24,18229.35,2026-05-11 01:05:36.295207,Uber,Mumbai,75,NO,"High transaction amount, Night transaction"
+732,24,18182.63,2026-05-11 14:27:36.299213,Uber,Kolkata,50,NO,High transaction amount
+772,24,244.21,2026-05-12 17:21:36.299213,ATM,Bangalore,20,NO,Suspicious merchant
+795,24,8910.83,2026-05-12 18:19:36.299213,Swiggy,Mumbai,0,NO,Normal Transaction
+926,24,6546.39,2026-05-14 00:19:36.300213,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+530,24,6384.97,2026-05-15 03:50:36.297214,Amazon,Mumbai,25,NO,Night transaction
+212,24,4723.83,2026-05-15 10:00:36.273193,Amazon,Delhi,20,NO,High-risk location
+623,24,11684.65,2026-05-15 10:03:36.298213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+92,24,19748.89,2026-05-16 01:49:36.273193,Swiggy,Kolkata,75,NO,"High transaction amount, Night transaction"
+501,24,2878.02,2026-05-16 06:12:36.297214,ATM,Mumbai,20,NO,Suspicious merchant
+303,24,18501.55,2026-05-16 15:33:36.274190,Swiggy,Bangalore,50,NO,High transaction amount
+364,24,13780.17,2026-05-18 05:42:36.296217,ATM,Mumbai,20,NO,Suspicious merchant
+146,24,16595.34,2026-05-18 10:26:36.273193,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+297,24,7837.56,2026-05-18 11:23:36.274190,Uber,Kolkata,0,NO,Normal Transaction
+513,24,2283.15,2026-05-19 08:07:36.297214,Amazon,Mumbai,0,NO,Normal Transaction
+596,24,19480.34,2026-05-20 05:33:36.298213,Swiggy,Bangalore,50,NO,High transaction amount
+317,24,1094.09,2026-05-21 01:01:36.295207,Swiggy,Bangalore,25,NO,Night transaction
+733,24,5339.32,2026-05-21 17:54:36.299213,Swiggy,Bangalore,0,NO,Normal Transaction
+654,24,16970.95,2026-05-22 09:33:36.298213,Swiggy,Mumbai,50,NO,High transaction amount
+331,25,12433.23,2026-05-09 07:18:36.296217,Flipkart,Delhi,20,NO,High-risk location
+168,25,16207.75,2026-05-10 10:40:36.273193,Uber,Kolkata,50,NO,High transaction amount
+788,25,8308.37,2026-05-10 12:19:36.299213,Flipkart,Mumbai,0,NO,Normal Transaction
+435,25,743.25,2026-05-12 01:04:36.296217,Uber,Mumbai,25,NO,Night transaction
+296,25,3735.93,2026-05-12 06:54:36.274190,ATM,Kolkata,20,NO,Suspicious merchant
+56,25,8707.65,2026-05-13 01:45:36.272193,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+528,25,13555.96,2026-05-14 19:26:36.297214,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+294,25,14362.13,2026-05-15 04:14:36.274190,Swiggy,Bangalore,25,NO,Night transaction
+460,25,6137.08,2026-05-15 13:45:36.297214,Amazon,Delhi,20,NO,High-risk location
+292,25,19263.35,2026-05-15 21:18:36.274190,Flipkart,Bangalore,50,NO,High transaction amount
+982,25,11789.9,2026-05-16 10:45:36.301213,Swiggy,Bangalore,0,NO,Normal Transaction
+383,25,9147.29,2026-05-17 18:37:36.296217,Swiggy,Bangalore,0,NO,Normal Transaction
+520,25,1774.93,2026-05-18 16:40:36.297214,Amazon,Bangalore,0,NO,Normal Transaction
+681,25,2430.65,2026-05-18 23:21:36.298213,ATM,Bangalore,20,NO,Suspicious merchant
+492,25,8604.55,2026-05-19 09:47:36.297214,Flipkart,Mumbai,0,NO,Normal Transaction
+882,25,2781.72,2026-05-20 02:22:36.300213,Amazon,Bangalore,25,NO,Night transaction
+458,25,11979.82,2026-05-20 16:59:36.297214,Swiggy,Kolkata,0,NO,Normal Transaction
+901,25,2373.38,2026-05-20 19:07:36.300213,Amazon,Mumbai,0,NO,Normal Transaction
+672,25,13113.54,2026-05-20 23:09:36.298213,Swiggy,Mumbai,0,NO,Normal Transaction
+131,25,8311.14,2026-05-21 00:28:36.273193,Uber,Kolkata,25,NO,Night transaction
+660,25,3855.81,2026-05-22 01:40:36.298213,Amazon,Kolkata,25,NO,Night transaction
+507,25,5579.25,2026-05-22 06:00:36.297214,ATM,Kolkata,20,NO,Suspicious merchant
+866,26,10740.81,2026-05-09 14:46:36.300213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+770,26,18414.91,2026-05-10 13:53:36.299213,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+662,26,6558.84,2026-05-11 23:54:36.298213,ATM,Mumbai,20,NO,Suspicious merchant
+64,26,10369.24,2026-05-12 15:59:36.272193,Flipkart,Kolkata,0,NO,Normal Transaction
+946,26,3386.29,2026-05-13 17:14:36.300213,Swiggy,Delhi,20,NO,High-risk location
+767,26,18766.09,2026-05-13 20:02:36.299213,Amazon,Mumbai,50,NO,High transaction amount
+207,26,17165.42,2026-05-13 23:31:36.273193,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+428,26,8709.02,2026-05-14 18:30:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+661,26,496.74,2026-05-15 08:09:36.298213,Swiggy,Mumbai,0,NO,Normal Transaction
+958,26,5643.24,2026-05-15 09:39:36.301213,Amazon,Mumbai,0,NO,Normal Transaction
+493,26,8349.1,2026-05-15 19:50:36.297214,Uber,Kolkata,0,NO,Normal Transaction
+886,26,5830.08,2026-05-15 23:42:36.300213,Flipkart,Bangalore,0,NO,Normal Transaction
+16,26,11768.39,2026-05-16 15:57:36.272193,Uber,Delhi,20,NO,High-risk location
+126,26,17047.42,2026-05-17 02:24:36.273193,Amazon,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+41,26,14010.05,2026-05-17 02:50:36.272193,Uber,Mumbai,25,NO,Night transaction
+410,26,13656.26,2026-05-17 19:58:36.296217,Amazon,Kolkata,0,NO,Normal Transaction
+394,26,19677.52,2026-05-18 07:11:36.296217,Uber,Mumbai,50,NO,High transaction amount
+42,26,10381.7,2026-05-18 10:49:36.272193,Flipkart,Delhi,20,NO,High-risk location
+159,26,15915.38,2026-05-19 10:52:36.273193,Flipkart,Bangalore,50,NO,High transaction amount
+148,26,16161.29,2026-05-19 14:47:36.273193,Swiggy,Mumbai,50,NO,High transaction amount
+616,26,13099.03,2026-05-20 09:16:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+358,26,9432.64,2026-05-20 19:30:36.296217,Uber,Delhi,20,NO,High-risk location
+1000,26,4200.25,2026-05-20 22:37:36.301213,ATM,Bangalore,20,NO,Suspicious merchant
+950,27,7258.03,2026-05-09 07:00:36.301213,Swiggy,Bangalore,0,NO,Normal Transaction
+175,27,5800.03,2026-05-12 15:18:36.273193,Flipkart,Delhi,20,NO,High-risk location
+496,27,14402.92,2026-05-12 18:59:36.297214,Swiggy,Delhi,20,NO,High-risk location
+366,27,16100.9,2026-05-13 16:39:36.296217,Swiggy,Kolkata,50,NO,High transaction amount
+595,27,9304.16,2026-05-13 21:52:36.298213,ATM,Mumbai,20,NO,Suspicious merchant
+694,27,6116.88,2026-05-14 09:59:36.298213,Flipkart,Mumbai,0,NO,Normal Transaction
+960,27,4026.26,2026-05-14 14:20:36.301213,ATM,Bangalore,20,NO,Suspicious merchant
+801,27,1791.69,2026-05-15 00:02:36.299213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+480,27,12807.42,2026-05-15 13:58:36.297214,Uber,Kolkata,0,NO,Normal Transaction
+731,27,4944.46,2026-05-16 11:19:36.299213,Uber,Bangalore,0,NO,Normal Transaction
+673,27,12291.94,2026-05-17 03:09:36.298213,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+186,27,18467.43,2026-05-18 23:16:36.273193,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+762,27,8349.39,2026-05-20 01:44:36.299213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+11,27,6760.61,2026-05-20 19:09:36.272193,Uber,Mumbai,0,NO,Normal Transaction
+267,27,10728.5,2026-05-22 00:08:36.274190,Uber,Kolkata,25,NO,Night transaction
+613,27,10657.19,2026-05-22 04:43:36.298213,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+721,28,11383.77,2026-05-09 06:05:36.299213,ATM,Mumbai,20,NO,Suspicious merchant
+601,28,19689.63,2026-05-09 19:10:36.298213,Uber,Bangalore,50,NO,High transaction amount
+129,28,14049.76,2026-05-09 22:04:36.273193,Swiggy,Kolkata,0,NO,Normal Transaction
+413,28,10373.82,2026-05-10 12:51:36.296217,Uber,Bangalore,0,NO,Normal Transaction
+911,28,6431.55,2026-05-11 04:09:36.300213,Amazon,Mumbai,25,NO,Night transaction
+488,28,5503.84,2026-05-11 16:08:36.297214,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+893,28,16994.14,2026-05-11 18:40:36.300213,Swiggy,Kolkata,50,NO,High transaction amount
+668,28,9441.29,2026-05-12 02:15:36.298213,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+898,28,14704.31,2026-05-13 08:59:36.300213,ATM,Mumbai,20,NO,Suspicious merchant
+143,28,15152.9,2026-05-13 22:50:36.273193,Amazon,Mumbai,50,NO,High transaction amount
+567,28,11004.4,2026-05-15 12:40:36.297214,Amazon,Bangalore,0,NO,Normal Transaction
+401,28,2780.57,2026-05-16 11:01:36.296217,Amazon,Kolkata,0,NO,Normal Transaction
+962,28,19684.09,2026-05-16 13:08:36.301213,Amazon,Mumbai,50,NO,High transaction amount
+19,28,17840.35,2026-05-17 06:21:36.272193,Flipkart,Kolkata,50,NO,High transaction amount
+814,28,19660.56,2026-05-17 15:28:36.299213,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+508,28,8745.22,2026-05-17 16:21:36.297214,Amazon,Bangalore,0,NO,Normal Transaction
+838,28,10893.95,2026-05-18 05:30:36.300213,Amazon,Kolkata,0,NO,Normal Transaction
+859,28,12653.39,2026-05-19 17:20:36.300213,Swiggy,Bangalore,0,NO,Normal Transaction
+735,28,6757.73,2026-05-19 23:44:36.299213,Flipkart,Delhi,20,NO,High-risk location
+658,28,18472.28,2026-05-20 05:30:36.298213,Amazon,Kolkata,50,NO,High transaction amount
+135,28,10670.53,2026-05-20 11:05:36.273193,Uber,Bangalore,0,NO,Normal Transaction
+643,28,8520.88,2026-05-21 04:31:36.298213,Swiggy,Bangalore,25,NO,Night transaction
+240,29,13551.09,2026-05-10 09:49:36.274190,Flipkart,Kolkata,0,NO,Normal Transaction
+954,29,2637.82,2026-05-11 16:03:36.301213,Uber,Mumbai,0,NO,Normal Transaction
+517,29,4498.66,2026-05-12 06:55:36.297214,ATM,Kolkata,20,NO,Suspicious merchant
+418,29,9119.76,2026-05-12 07:54:36.296217,Amazon,Bangalore,0,NO,Normal Transaction
+825,29,16817.47,2026-05-13 07:38:36.300213,Uber,Kolkata,50,NO,High transaction amount
+998,29,15088.81,2026-05-13 20:15:36.301213,Flipkart,Bangalore,50,NO,High transaction amount
+307,29,12204.47,2026-05-14 09:36:36.274190,Amazon,Delhi,20,NO,High-risk location
+327,29,13401.81,2026-05-14 21:47:36.295207,Uber,Delhi,20,NO,High-risk location
+708,29,300.19,2026-05-16 07:18:36.299213,ATM,Mumbai,20,NO,Suspicious merchant
+288,29,3075.75,2026-05-16 12:21:36.274190,Swiggy,Kolkata,0,NO,Normal Transaction
+91,29,4582.95,2026-05-17 08:05:36.273193,Flipkart,Kolkata,0,NO,Normal Transaction
+50,29,5496.74,2026-05-17 18:03:36.272193,Swiggy,Delhi,20,NO,High-risk location
+404,29,4652.36,2026-05-19 13:39:36.296217,ATM,Bangalore,20,NO,Suspicious merchant
+543,29,11465.39,2026-05-21 17:15:36.297214,Amazon,Mumbai,0,NO,Normal Transaction
+607,29,12339.59,2026-05-22 03:05:36.298213,Amazon,Bangalore,25,NO,Night transaction
+756,29,7781.11,2026-05-22 04:37:36.299213,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+315,30,3318.95,2026-05-08 16:40:36.295207,Swiggy,Kolkata,0,NO,Normal Transaction
+856,30,14619.86,2026-05-10 00:33:36.300213,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+827,30,6805.38,2026-05-11 00:00:36.300213,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+707,30,11460.66,2026-05-11 14:03:36.299213,Uber,Bangalore,0,NO,Normal Transaction
+274,30,2308.83,2026-05-12 07:43:36.274190,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+614,30,14585.89,2026-05-12 22:00:36.298213,Uber,Mumbai,0,NO,Normal Transaction
+949,30,11943.32,2026-05-13 11:13:36.301213,Uber,Kolkata,0,NO,Normal Transaction
+102,30,3918.72,2026-05-13 12:07:36.273193,Flipkart,Mumbai,0,NO,Normal Transaction
+438,30,3605.6,2026-05-14 23:14:36.296217,Amazon,Delhi,20,NO,High-risk location
+892,30,19569.21,2026-05-15 13:13:36.300213,Amazon,Kolkata,50,NO,High transaction amount
+105,30,13564.7,2026-05-15 17:26:36.273193,Uber,Delhi,20,NO,High-risk location
+407,30,19456.99,2026-05-16 12:55:36.296217,Uber,Kolkata,50,NO,High transaction amount
+888,30,2361.15,2026-05-16 13:27:36.300213,Swiggy,Bangalore,0,NO,Normal Transaction
+106,30,8413.93,2026-05-17 22:04:36.273193,ATM,Mumbai,20,NO,Suspicious merchant
+408,30,2933.13,2026-05-18 10:19:36.296217,Amazon,Mumbai,0,NO,Normal Transaction
+771,30,17018.34,2026-05-18 17:14:36.299213,Amazon,Bangalore,50,NO,High transaction amount
+642,30,18893.71,2026-05-19 02:24:36.298213,Flipkart,Mumbai,75,NO,"High transaction amount, Night transaction"
+948,30,6323.23,2026-05-19 07:20:36.301213,ATM,Mumbai,20,NO,Suspicious merchant
+638,30,335.22,2026-05-19 22:46:36.298213,ATM,Kolkata,20,NO,Suspicious merchant
+325,30,18092.64,2026-05-19 23:21:36.295207,Amazon,Bangalore,50,NO,High transaction amount
+675,30,11592.25,2026-05-20 15:46:36.298213,Flipkart,Bangalore,0,NO,Normal Transaction
+874,30,3574.89,2026-05-21 08:29:36.300213,Uber,Mumbai,0,NO,Normal Transaction
+526,30,16326.64,2026-05-21 16:14:36.297214,Flipkart,Mumbai,50,NO,High transaction amount
+863,30,19200.69,2026-05-21 23:47:36.300213,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+578,31,9662.12,2026-05-08 15:06:36.298213,Uber,Bangalore,0,NO,Normal Transaction
+219,31,15336.36,2026-05-08 20:17:36.274190,Amazon,Mumbai,50,NO,High transaction amount
+723,31,1994.39,2026-05-09 09:27:36.299213,Uber,Kolkata,0,NO,Normal Transaction
+512,31,18184.01,2026-05-09 21:54:36.297214,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+996,31,5522.5,2026-05-10 11:38:36.301213,Flipkart,Mumbai,0,NO,Normal Transaction
+137,31,5431.28,2026-05-11 01:08:36.273193,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+390,31,15372.19,2026-05-11 01:40:36.296217,ATM,Bangalore,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+285,31,4086.05,2026-05-11 13:37:36.274190,Flipkart,Delhi,20,NO,High-risk location
+319,31,18490.75,2026-05-12 23:23:36.295207,Uber,Bangalore,50,NO,High transaction amount
+695,31,14825.46,2026-05-14 12:49:36.298213,Swiggy,Delhi,20,NO,High-risk location
+637,31,6146.93,2026-05-14 14:09:36.298213,Swiggy,Mumbai,0,NO,Normal Transaction
+251,31,6549.22,2026-05-14 21:03:36.274190,Flipkart,Mumbai,0,NO,Normal Transaction
+749,31,1764.56,2026-05-15 08:39:36.299213,Flipkart,Bangalore,0,NO,Normal Transaction
+156,31,7871.79,2026-05-15 20:28:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+664,31,19303.77,2026-05-16 17:40:36.298213,Flipkart,Bangalore,50,NO,High transaction amount
+646,31,8863.26,2026-05-18 02:51:36.298213,ATM,Bangalore,45,NO,"Night transaction, Suspicious merchant"
+193,31,104.27,2026-05-19 00:46:36.273193,Uber,Bangalore,25,NO,Night transaction
+908,31,11817.82,2026-05-19 05:19:36.300213,ATM,Mumbai,20,NO,Suspicious merchant
+869,31,5677.35,2026-05-19 10:35:36.300213,Amazon,Delhi,20,NO,High-risk location
+95,31,10691.71,2026-05-19 21:25:36.273193,Swiggy,Kolkata,0,NO,Normal Transaction
+277,31,4646.82,2026-05-19 22:53:36.274190,Swiggy,Bangalore,0,NO,Normal Transaction
+894,31,14215.25,2026-05-20 03:52:36.300213,Amazon,Mumbai,25,NO,Night transaction
+187,31,1036.1,2026-05-20 07:34:36.273193,Amazon,Delhi,20,NO,High-risk location
+329,31,15814.96,2026-05-21 16:56:36.296217,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+712,32,14427.73,2026-05-09 04:31:36.299213,Uber,Mumbai,25,NO,Night transaction
+338,32,6594.68,2026-05-09 08:45:36.296217,Uber,Delhi,20,NO,High-risk location
+983,32,18721.05,2026-05-10 00:58:36.301213,ATM,Bangalore,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+585,32,13493.9,2026-05-10 01:01:36.298213,Swiggy,Bangalore,25,NO,Night transaction
+720,32,5376.88,2026-05-11 11:23:36.299213,Flipkart,Mumbai,0,NO,Normal Transaction
+290,32,6873.68,2026-05-11 21:38:36.274190,Swiggy,Bangalore,0,NO,Normal Transaction
+655,32,699.58,2026-05-11 22:20:36.298213,Flipkart,Mumbai,0,NO,Normal Transaction
+876,32,5904.92,2026-05-12 00:12:36.300213,Amazon,Mumbai,25,NO,Night transaction
+300,32,16888.27,2026-05-12 04:59:36.274190,ATM,Kolkata,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+38,32,15707.27,2026-05-12 21:23:36.272193,Amazon,Kolkata,50,NO,High transaction amount
+952,32,18498.53,2026-05-13 02:41:36.301213,Flipkart,Kolkata,75,NO,"High transaction amount, Night transaction"
+154,32,1330.59,2026-05-15 00:38:36.273193,Swiggy,Bangalore,25,NO,Night transaction
+545,32,16319.77,2026-05-15 13:48:36.297214,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+448,32,17571.41,2026-05-19 09:10:36.296217,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+241,32,18639.39,2026-05-19 11:45:36.274190,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+422,32,6341.63,2026-05-20 02:35:36.296217,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+283,32,4224.94,2026-05-21 01:02:36.274190,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+830,32,6905.07,2026-05-21 10:44:36.300213,Flipkart,Mumbai,0,NO,Normal Transaction
+256,32,9743.61,2026-05-22 12:13:36.274190,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+556,33,8996.88,2026-05-08 17:04:36.297214,Flipkart,Mumbai,0,NO,Normal Transaction
+46,33,13311.08,2026-05-11 14:53:36.272193,Amazon,Bangalore,0,NO,Normal Transaction
+589,33,18077.42,2026-05-12 05:12:36.298213,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+111,33,16680.3,2026-05-13 05:47:36.273193,Uber,Mumbai,50,NO,High transaction amount
+118,33,10795.55,2026-05-14 00:05:36.273193,Uber,Mumbai,25,NO,Night transaction
+153,33,1070.49,2026-05-17 11:33:36.273193,Amazon,Delhi,20,NO,High-risk location
+951,33,14001.54,2026-05-18 05:08:36.301213,Amazon,Bangalore,0,NO,Normal Transaction
+640,33,4468.04,2026-05-18 19:54:36.298213,Uber,Delhi,20,NO,High-risk location
+575,33,13084.42,2026-05-21 16:38:36.297214,Amazon,Bangalore,0,NO,Normal Transaction
+3,33,14016.54,2026-05-21 21:46:36.272193,Flipkart,Bangalore,0,NO,Normal Transaction
+591,33,2585.61,2026-05-21 23:12:36.298213,Amazon,Delhi,20,NO,High-risk location
+722,34,1801.89,2026-05-08 22:03:36.299213,Amazon,Bangalore,0,NO,Normal Transaction
+373,34,12512.15,2026-05-09 22:20:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+112,34,1277.15,2026-05-10 01:29:36.273193,Uber,Bangalore,25,NO,Night transaction
+930,34,16561.56,2026-05-10 10:40:36.300213,Flipkart,Mumbai,50,NO,High transaction amount
+553,34,9286.83,2026-05-11 22:23:36.297214,ATM,Kolkata,20,NO,Suspicious merchant
+177,34,17125.34,2026-05-13 17:40:36.273193,Uber,Bangalore,50,NO,High transaction amount
+185,34,3103.98,2026-05-14 02:58:36.273193,Swiggy,Kolkata,25,NO,Night transaction
+641,34,15933.87,2026-05-15 11:30:36.298213,Swiggy,Bangalore,50,NO,High transaction amount
+967,34,19342.48,2026-05-17 16:00:36.301213,Amazon,Kolkata,50,NO,High transaction amount
+209,34,6516.66,2026-05-19 01:11:36.273193,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+70,34,331.96,2026-05-19 10:41:36.272193,Swiggy,Bangalore,0,NO,Normal Transaction
+96,34,18096.44,2026-05-19 19:28:36.273193,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+66,34,13453.25,2026-05-21 10:30:36.272193,Flipkart,Delhi,20,NO,High-risk location
+26,34,3034.48,2026-05-21 20:19:36.272193,Amazon,Bangalore,0,NO,Normal Transaction
+698,34,19741.66,2026-05-22 07:12:36.298213,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+47,35,16635.55,2026-05-09 07:58:36.272193,Flipkart,Kolkata,50,NO,High transaction amount
+425,35,14251.24,2026-05-09 08:17:36.296217,Amazon,Bangalore,0,NO,Normal Transaction
+181,35,6946.08,2026-05-09 11:06:36.273193,Swiggy,Mumbai,0,NO,Normal Transaction
+510,35,19316.24,2026-05-10 00:42:36.297214,Amazon,Bangalore,75,NO,"High transaction amount, Night transaction"
+332,35,17722.27,2026-05-10 15:43:36.296217,Swiggy,Kolkata,50,NO,High transaction amount
+61,35,14410.44,2026-05-10 19:46:36.272193,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+150,35,11011.23,2026-05-11 23:04:36.273193,Swiggy,Mumbai,0,NO,Normal Transaction
+249,35,18100.25,2026-05-12 13:36:36.274190,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+396,35,16856.82,2026-05-13 06:13:36.296217,Amazon,Kolkata,50,NO,High transaction amount
+537,35,8196.4,2026-05-13 15:04:36.297214,Swiggy,Delhi,20,NO,High-risk location
+468,35,18963.25,2026-05-14 02:55:36.297214,Flipkart,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+195,35,5767.06,2026-05-14 17:11:36.273193,Amazon,Bangalore,0,NO,Normal Transaction
+252,35,14711.89,2026-05-15 08:03:36.274190,Flipkart,Kolkata,0,NO,Normal Transaction
+716,35,8373.67,2026-05-16 08:19:36.299213,Flipkart,Kolkata,0,NO,Normal Transaction
+445,35,10133.77,2026-05-17 17:47:36.296217,ATM,Kolkata,20,NO,Suspicious merchant
+344,35,14004.21,2026-05-17 19:51:36.296217,Flipkart,Bangalore,0,NO,Normal Transaction
+790,35,7310.26,2026-05-19 06:10:36.299213,Flipkart,Kolkata,0,NO,Normal Transaction
+817,35,16479.13,2026-05-20 02:43:36.299213,Flipkart,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+169,35,16245.96,2026-05-20 06:40:36.273193,Swiggy,Mumbai,50,NO,High transaction amount
+527,35,14090.16,2026-05-20 21:40:36.297214,Swiggy,Mumbai,0,NO,Normal Transaction
+659,35,15075.06,2026-05-21 04:15:36.298213,ATM,Kolkata,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+519,35,19851.61,2026-05-21 16:58:36.297214,Swiggy,Mumbai,50,NO,High transaction amount
+889,36,6010.34,2026-05-10 15:33:36.300213,Amazon,Kolkata,0,NO,Normal Transaction
+620,36,8780.2,2026-05-10 18:15:36.298213,Flipkart,Mumbai,0,NO,Normal Transaction
+832,36,12193.04,2026-05-11 23:13:36.300213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+989,36,10991.35,2026-05-13 00:43:36.301213,ATM,Bangalore,45,NO,"Night transaction, Suspicious merchant"
+730,36,7388.7,2026-05-14 02:54:36.299213,Flipkart,Kolkata,25,NO,Night transaction
+851,36,16035.84,2026-05-15 05:00:36.300213,Amazon,Mumbai,50,NO,High transaction amount
+236,36,12064.24,2026-05-16 00:27:36.274190,ATM,Kolkata,45,NO,"Night transaction, Suspicious merchant"
+365,36,4271.2,2026-05-16 01:39:36.296217,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+743,36,4574.57,2026-05-16 22:21:36.299213,ATM,Bangalore,20,NO,Suspicious merchant
+353,36,9039.19,2026-05-19 01:25:36.296217,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+89,36,16404.6,2026-05-19 05:10:36.273193,Swiggy,Kolkata,50,NO,High transaction amount
+836,36,19375.56,2026-05-19 10:20:36.300213,Flipkart,Mumbai,50,NO,High transaction amount
+682,36,4126.09,2026-05-20 01:56:36.298213,Uber,Kolkata,25,NO,Night transaction
+829,36,13646.47,2026-05-20 14:26:36.300213,Flipkart,Delhi,20,NO,High-risk location
+990,36,17230.43,2026-05-21 12:39:36.301213,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+953,36,17254.22,2026-05-22 07:40:36.301213,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+121,37,15877.3,2026-05-08 16:49:36.273193,Amazon,Bangalore,50,NO,High transaction amount
+546,37,13462.11,2026-05-08 23:04:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+803,37,18068.87,2026-05-09 16:21:36.299213,Uber,Kolkata,50,NO,High transaction amount
+690,37,6712.58,2026-05-09 18:06:36.298213,Amazon,Kolkata,0,NO,Normal Transaction
+278,37,13516.55,2026-05-10 04:36:36.274190,Uber,Mumbai,25,NO,Night transaction
+985,37,8780.65,2026-05-10 22:36:36.301213,Swiggy,Bangalore,0,NO,Normal Transaction
+405,37,16337.31,2026-05-11 03:48:36.296217,Uber,Bangalore,75,NO,"High transaction amount, Night transaction"
+49,37,6211.97,2026-05-11 14:11:36.272193,Amazon,Delhi,20,NO,High-risk location
+178,37,6622.27,2026-05-12 09:38:36.273193,Amazon,Delhi,20,NO,High-risk location
+32,37,9994.84,2026-05-13 00:46:36.272193,Swiggy,Bangalore,25,NO,Night transaction
+442,37,16500.17,2026-05-14 05:41:36.296217,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+652,37,6125.4,2026-05-15 23:05:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+342,37,16844.04,2026-05-16 09:58:36.296217,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+840,37,1240.07,2026-05-16 15:10:36.300213,Uber,Delhi,20,NO,High-risk location
+453,37,3791.36,2026-05-16 19:09:36.297214,ATM,Kolkata,20,NO,Suspicious merchant
+701,37,2175.25,2026-05-16 23:14:36.299213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+136,37,1246.23,2026-05-18 01:36:36.273193,Flipkart,Bangalore,25,NO,Night transaction
+828,37,6715.66,2026-05-19 00:39:36.300213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+978,37,11876.88,2026-05-19 07:53:36.301213,ATM,Bangalore,20,NO,Suspicious merchant
+943,37,14593.15,2026-05-19 22:59:36.300213,Flipkart,Delhi,20,NO,High-risk location
+944,37,5610.77,2026-05-21 10:22:36.300213,Swiggy,Delhi,20,NO,High-risk location
+160,38,18892.0,2026-05-08 15:30:36.273193,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+65,38,3528.78,2026-05-08 23:52:36.272193,Flipkart,Mumbai,0,NO,Normal Transaction
+706,38,14715.45,2026-05-09 14:28:36.299213,ATM,Kolkata,20,NO,Suspicious merchant
+931,38,4847.68,2026-05-09 23:56:36.300213,Flipkart,Delhi,20,NO,High-risk location
+245,38,13297.83,2026-05-10 04:23:36.274190,ATM,Bangalore,45,NO,"Night transaction, Suspicious merchant"
+593,38,18450.23,2026-05-11 13:23:36.298213,Uber,Bangalore,50,NO,High transaction amount
+792,38,8414.06,2026-05-11 17:04:36.299213,Amazon,Delhi,20,NO,High-risk location
+430,38,3559.25,2026-05-11 19:12:36.296217,Uber,Delhi,20,NO,High-risk location
+961,38,982.22,2026-05-12 13:32:36.301213,Flipkart,Bangalore,0,NO,Normal Transaction
+312,38,6177.51,2026-05-13 10:08:36.295207,Swiggy,Delhi,20,NO,High-risk location
+44,38,2701.03,2026-05-13 20:08:36.272193,ATM,Bangalore,20,NO,Suspicious merchant
+224,38,3600.78,2026-05-14 02:35:36.274190,Flipkart,Bangalore,25,NO,Night transaction
+925,38,11960.0,2026-05-14 18:04:36.300213,Amazon,Kolkata,0,NO,Normal Transaction
+842,38,7846.71,2026-05-14 20:42:36.300213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+650,38,12300.54,2026-05-15 22:42:36.298213,Flipkart,Bangalore,0,NO,Normal Transaction
+740,38,9997.77,2026-05-17 12:35:36.299213,ATM,Bangalore,20,NO,Suspicious merchant
+923,38,7381.88,2026-05-17 13:18:36.300213,Swiggy,Bangalore,0,NO,Normal Transaction
+424,38,6078.84,2026-05-18 03:55:36.296217,Swiggy,Mumbai,25,NO,Night transaction
+824,38,5708.86,2026-05-20 20:21:36.300213,ATM,Mumbai,20,NO,Suspicious merchant
+766,38,19840.82,2026-05-21 01:18:36.299213,Uber,Bangalore,75,NO,"High transaction amount, Night transaction"
+279,39,16682.58,2026-05-08 20:38:36.274190,Swiggy,Bangalore,50,NO,High transaction amount
+412,39,14802.38,2026-05-09 01:18:36.296217,Flipkart,Mumbai,25,NO,Night transaction
+210,39,5676.76,2026-05-09 18:38:36.273193,Flipkart,Mumbai,0,NO,Normal Transaction
+481,39,12768.1,2026-05-10 15:39:36.297214,Amazon,Kolkata,0,NO,Normal Transaction
+945,39,16891.12,2026-05-11 18:12:36.300213,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+434,39,4661.94,2026-05-12 14:11:36.296217,Swiggy,Mumbai,0,NO,Normal Transaction
+986,39,3851.65,2026-05-12 23:10:36.301213,Uber,Mumbai,0,NO,Normal Transaction
+531,39,18447.65,2026-05-13 16:55:36.297214,Flipkart,Kolkata,50,NO,High transaction amount
+529,39,8217.92,2026-05-13 18:13:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+713,39,4867.65,2026-05-13 19:19:36.299213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+793,39,5955.16,2026-05-13 19:53:36.299213,Swiggy,Delhi,20,NO,High-risk location
+710,39,17039.88,2026-05-13 22:41:36.299213,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+599,39,16637.38,2026-05-15 01:23:36.298213,ATM,Bangalore,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+469,39,9077.76,2026-05-15 02:25:36.297214,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+214,39,4168.47,2026-05-16 17:33:36.274190,Amazon,Kolkata,0,NO,Normal Transaction
+62,39,7460.37,2026-05-16 22:06:36.272193,ATM,Kolkata,20,NO,Suspicious merchant
+918,39,16908.17,2026-05-17 02:30:36.300213,Amazon,Kolkata,75,NO,"High transaction amount, Night transaction"
+377,39,15621.05,2026-05-18 13:39:36.296217,Uber,Bangalore,50,NO,High transaction amount
+420,39,13967.78,2026-05-18 13:50:36.296217,Amazon,Mumbai,0,NO,Normal Transaction
+158,39,15387.22,2026-05-20 08:05:36.273193,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+346,39,6745.46,2026-05-21 04:53:36.296217,Flipkart,Bangalore,25,NO,Night transaction
+107,39,4140.36,2026-05-21 10:49:36.273193,Flipkart,Delhi,20,NO,High-risk location
+90,39,11610.05,2026-05-21 16:07:36.273193,Amazon,Bangalore,0,NO,Normal Transaction
+523,39,12153.47,2026-05-22 07:20:36.297214,ATM,Mumbai,20,NO,Suspicious merchant
+114,40,19604.98,2026-05-09 08:47:36.273193,Swiggy,Mumbai,50,NO,High transaction amount
+841,40,7197.25,2026-05-09 16:21:36.300213,ATM,Kolkata,20,NO,Suspicious merchant
+624,40,3883.45,2026-05-10 06:46:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+389,40,9810.47,2026-05-10 19:22:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+855,40,3668.23,2026-05-11 16:39:36.300213,Flipkart,Delhi,20,NO,High-risk location
+979,40,17079.0,2026-05-12 02:46:36.301213,Flipkart,Bangalore,75,NO,"High transaction amount, Night transaction"
+700,40,5789.37,2026-05-12 02:52:36.299213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+924,40,3141.61,2026-05-12 05:33:36.300213,Amazon,Bangalore,0,NO,Normal Transaction
+939,40,2598.76,2026-05-13 14:07:36.300213,Amazon,Delhi,20,NO,High-risk location
+843,40,12825.16,2026-05-14 04:51:36.300213,Swiggy,Mumbai,25,NO,Night transaction
+227,40,12607.62,2026-05-15 04:21:36.274190,Uber,Bangalore,25,NO,Night transaction
+935,40,5075.52,2026-05-19 06:30:36.300213,Flipkart,Bangalore,0,NO,Normal Transaction
+298,40,9280.74,2026-05-19 11:32:36.274190,Uber,Kolkata,0,NO,Normal Transaction
+400,40,14768.26,2026-05-22 00:20:36.296217,Swiggy,Kolkata,25,NO,Night transaction
+151,40,2042.13,2026-05-22 09:39:36.273193,Flipkart,Bangalore,0,NO,Normal Transaction
+85,41,3960.51,2026-05-09 02:33:36.272193,Uber,Mumbai,25,NO,Night transaction
+343,41,1428.39,2026-05-09 13:40:36.296217,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+818,41,18624.42,2026-05-09 18:27:36.299213,Uber,Bangalore,50,NO,High transaction amount
+968,41,2332.04,2026-05-10 11:11:36.301213,Uber,Bangalore,0,NO,Normal Transaction
+789,41,1391.86,2026-05-11 05:00:36.299213,Flipkart,Kolkata,0,NO,Normal Transaction
+666,41,15471.14,2026-05-11 20:11:36.298213,Flipkart,Mumbai,50,NO,High transaction amount
+857,41,14354.35,2026-05-13 20:19:36.300213,Flipkart,Kolkata,0,NO,Normal Transaction
+997,41,12366.31,2026-05-14 08:53:36.301213,Swiggy,Kolkata,0,NO,Normal Transaction
+796,41,15413.17,2026-05-15 15:19:36.299213,Swiggy,Delhi,70,NO,"High transaction amount, High-risk location"
+509,41,1497.52,2026-05-17 08:14:36.297214,Amazon,Delhi,20,NO,High-risk location
+421,41,17406.83,2026-05-17 09:47:36.296217,Flipkart,Bangalore,50,NO,High transaction amount
+323,41,4805.48,2026-05-18 03:07:36.295207,Flipkart,Mumbai,25,NO,Night transaction
+43,41,8869.91,2026-05-18 07:00:36.272193,Swiggy,Kolkata,0,NO,Normal Transaction
+17,41,383.84,2026-05-19 17:57:36.272193,Flipkart,Mumbai,0,NO,Normal Transaction
+399,41,15466.09,2026-05-19 23:33:36.296217,Uber,Mumbai,50,NO,High transaction amount
+13,41,11901.26,2026-05-21 04:33:36.272193,Uber,Kolkata,25,NO,Night transaction
+976,41,13987.19,2026-05-21 07:59:36.301213,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+748,41,19323.6,2026-05-22 07:32:36.299213,Flipkart,Kolkata,50,NO,High transaction amount
+625,42,14716.25,2026-05-08 20:25:36.298213,ATM,Mumbai,20,NO,Suspicious merchant
+535,42,19023.51,2026-05-10 13:12:36.297214,Swiggy,Kolkata,50,NO,High transaction amount
+199,42,8922.24,2026-05-10 16:10:36.273193,Swiggy,Bangalore,0,NO,Normal Transaction
+750,42,16968.09,2026-05-11 04:32:36.299213,Amazon,Mumbai,75,NO,"High transaction amount, Night transaction"
+861,42,7164.58,2026-05-11 17:47:36.300213,Amazon,Delhi,20,NO,High-risk location
+22,42,12430.45,2026-05-11 18:05:36.272193,Uber,Bangalore,0,NO,Normal Transaction
+584,42,12075.66,2026-05-11 22:51:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+779,42,19701.19,2026-05-13 01:50:36.299213,Flipkart,Kolkata,75,NO,"High transaction amount, Night transaction"
+899,42,3368.42,2026-05-15 19:19:36.300213,Uber,Delhi,20,NO,High-risk location
+306,42,12627.65,2026-05-15 21:30:36.274190,ATM,Kolkata,20,NO,Suspicious merchant
+568,42,17437.11,2026-05-15 22:43:36.297214,Uber,Kolkata,50,NO,High transaction amount
+172,42,18742.44,2026-05-16 16:07:36.273193,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+167,42,18433.34,2026-05-16 16:08:36.273193,Uber,Bangalore,50,NO,High transaction amount
+966,42,10649.03,2026-05-17 12:35:36.301213,Swiggy,Delhi,20,NO,High-risk location
+301,42,6608.57,2026-05-18 20:36:36.274190,Flipkart,Bangalore,0,NO,Normal Transaction
+600,42,2208.32,2026-05-19 21:00:36.298213,Uber,Delhi,20,NO,High-risk location
+963,42,1680.6,2026-05-20 03:05:36.301213,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+93,42,853.84,2026-05-20 12:20:36.273193,Amazon,Bangalore,0,NO,Normal Transaction
+514,42,18556.64,2026-05-21 08:23:36.297214,Uber,Mumbai,50,NO,High transaction amount
+544,42,2376.55,2026-05-21 11:21:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+485,43,5068.94,2026-05-08 17:11:36.297214,Flipkart,Kolkata,0,NO,Normal Transaction
+183,43,7056.56,2026-05-09 08:07:36.273193,Uber,Kolkata,0,NO,Normal Transaction
+368,43,15388.35,2026-05-11 04:56:36.296217,Amazon,Kolkata,75,NO,"High transaction amount, Night transaction"
+374,43,16681.41,2026-05-11 16:26:36.296217,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+213,43,15278.32,2026-05-12 06:15:36.274190,Amazon,Bangalore,50,NO,High transaction amount
+920,43,16617.42,2026-05-12 08:48:36.300213,Amazon,Bangalore,50,NO,High transaction amount
+592,43,7111.96,2026-05-12 19:04:36.298213,Flipkart,Bangalore,0,NO,Normal Transaction
+4,43,12404.15,2026-05-14 23:37:36.272193,Amazon,Bangalore,0,NO,Normal Transaction
+164,43,18507.75,2026-05-17 07:40:36.273193,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+785,43,18880.07,2026-05-18 00:32:36.299213,Amazon,Kolkata,75,NO,"High transaction amount, Night transaction"
+311,43,3716.96,2026-05-18 00:42:36.274190,Uber,Delhi,45,NO,"Night transaction, High-risk location"
+8,43,1627.61,2026-05-19 20:03:36.272193,Flipkart,Mumbai,0,NO,Normal Transaction
+692,43,13922.61,2026-05-20 04:33:36.298213,Uber,Bangalore,25,NO,Night transaction
+839,43,14500.35,2026-05-21 05:29:36.300213,ATM,Bangalore,20,NO,Suspicious merchant
+570,43,7469.42,2026-05-21 18:06:36.297214,Amazon,Mumbai,0,NO,Normal Transaction
+495,43,8053.6,2026-05-22 10:09:36.297214,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+461,44,16308.05,2026-05-08 19:51:36.297214,Amazon,Mumbai,50,NO,High transaction amount
+128,44,5584.42,2026-05-08 20:38:36.273193,Amazon,Delhi,20,NO,High-risk location
+429,44,5294.16,2026-05-09 01:58:36.296217,ATM,Bangalore,45,NO,"Night transaction, Suspicious merchant"
+27,44,8693.44,2026-05-09 16:28:36.272193,ATM,Kolkata,20,NO,Suspicious merchant
+466,44,10556.88,2026-05-09 20:09:36.297214,Flipkart,Mumbai,0,NO,Normal Transaction
+391,44,17808.53,2026-05-10 14:51:36.296217,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+612,44,18749.64,2026-05-11 03:14:36.298213,Amazon,Delhi,95,YES,"High transaction amount, Night transaction, High-risk location"
+973,44,11842.98,2026-05-11 21:21:36.301213,Flipkart,Mumbai,0,NO,Normal Transaction
+778,44,2211.03,2026-05-12 21:22:36.299213,ATM,Mumbai,20,NO,Suspicious merchant
+906,44,5691.54,2026-05-14 04:00:36.300213,Flipkart,Mumbai,25,NO,Night transaction
+971,44,18329.76,2026-05-14 20:14:36.301213,Uber,Bangalore,50,NO,High transaction amount
+611,44,18224.4,2026-05-17 01:10:36.298213,ATM,Bangalore,95,YES,"High transaction amount, Night transaction, Suspicious merchant"
+919,44,10448.96,2026-05-18 04:54:36.300213,Amazon,Kolkata,25,NO,Night transaction
+555,44,5929.53,2026-05-18 12:09:36.297214,ATM,Mumbai,20,NO,Suspicious merchant
+696,44,17100.49,2026-05-18 13:38:36.298213,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+270,44,16795.33,2026-05-20 03:43:36.274190,Swiggy,Mumbai,75,NO,"High transaction amount, Night transaction"
+269,44,19646.92,2026-05-20 08:15:36.274190,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+674,45,5479.92,2026-05-09 03:16:36.298213,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+988,45,19935.92,2026-05-10 22:10:36.301213,Uber,Kolkata,50,NO,High transaction amount
+149,45,4146.09,2026-05-10 22:27:36.273193,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+755,45,4856.03,2026-05-11 16:01:36.299213,Swiggy,Mumbai,0,NO,Normal Transaction
+571,45,13654.97,2026-05-11 17:03:36.297214,Uber,Mumbai,0,NO,Normal Transaction
+626,45,3365.66,2026-05-13 11:11:36.298213,Uber,Bangalore,0,NO,Normal Transaction
+686,45,14529.26,2026-05-13 13:13:36.298213,Uber,Kolkata,0,NO,Normal Transaction
+363,45,4969.25,2026-05-13 14:37:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+483,45,5475.04,2026-05-14 17:03:36.297214,Swiggy,Delhi,20,NO,High-risk location
+78,45,7758.54,2026-05-15 16:22:36.272193,Flipkart,Kolkata,0,NO,Normal Transaction
+215,45,7345.04,2026-05-16 05:21:36.274190,Amazon,Mumbai,0,NO,Normal Transaction
+433,45,15563.24,2026-05-18 14:57:36.296217,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+775,45,9492.97,2026-05-19 09:53:36.299213,Amazon,Mumbai,0,NO,Normal Transaction
+786,45,19437.96,2026-05-21 09:51:36.299213,Swiggy,Bangalore,50,NO,High transaction amount
+335,45,2388.42,2026-05-21 15:02:36.296217,Amazon,Kolkata,0,NO,Normal Transaction
+55,45,4442.68,2026-05-21 15:25:36.272193,Amazon,Delhi,20,NO,High-risk location
+234,46,5408.44,2026-05-08 19:34:36.274190,Uber,Bangalore,0,NO,Normal Transaction
+244,46,13738.28,2026-05-09 11:55:36.274190,Amazon,Delhi,20,NO,High-risk location
+956,46,9357.69,2026-05-09 12:46:36.301213,Amazon,Delhi,20,NO,High-risk location
+293,46,15158.37,2026-05-10 05:20:36.274190,Flipkart,Bangalore,50,NO,High transaction amount
+947,46,7847.47,2026-05-11 06:50:36.301213,Uber,Delhi,20,NO,High-risk location
+239,46,12980.96,2026-05-11 07:38:36.274190,Amazon,Mumbai,0,NO,Normal Transaction
+339,46,6020.28,2026-05-11 11:59:36.296217,Uber,Kolkata,0,NO,Normal Transaction
+74,46,13441.57,2026-05-11 15:11:36.272193,Uber,Delhi,20,NO,High-risk location
+691,46,13357.32,2026-05-12 11:22:36.298213,Flipkart,Kolkata,0,NO,Normal Transaction
+586,46,5009.12,2026-05-13 18:38:36.298213,Amazon,Bangalore,0,NO,Normal Transaction
+657,46,16510.55,2026-05-14 06:38:36.298213,Swiggy,Bangalore,50,NO,High transaction amount
+367,46,18924.05,2026-05-14 16:18:36.296217,Uber,Mumbai,50,NO,High transaction amount
+739,46,4609.56,2026-05-14 22:18:36.299213,Amazon,Mumbai,0,NO,Normal Transaction
+533,46,13437.86,2026-05-15 00:41:36.297214,Flipkart,Mumbai,25,NO,Night transaction
+784,46,3769.14,2026-05-15 01:51:36.299213,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+225,46,17767.57,2026-05-15 03:53:36.274190,Amazon,Bangalore,75,NO,"High transaction amount, Night transaction"
+629,46,5669.38,2026-05-16 18:14:36.298213,Flipkart,Bangalore,0,NO,Normal Transaction
+328,46,15530.5,2026-05-17 01:38:36.296217,Uber,Kolkata,75,NO,"High transaction amount, Night transaction"
+471,46,16941.23,2026-05-17 06:27:36.297214,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+139,46,17358.43,2026-05-17 17:17:36.273193,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+677,46,6422.12,2026-05-17 23:05:36.298213,Flipkart,Delhi,20,NO,High-risk location
+397,46,7282.83,2026-05-18 10:09:36.296217,Swiggy,Kolkata,0,NO,Normal Transaction
+676,46,9266.78,2026-05-19 02:50:36.298213,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+845,46,3355.03,2026-05-19 08:38:36.300213,Swiggy,Bangalore,0,NO,Normal Transaction
+603,46,10889.41,2026-05-19 09:49:36.298213,ATM,Kolkata,20,NO,Suspicious merchant
+84,46,17245.89,2026-05-19 13:40:36.272193,Uber,Mumbai,50,NO,High transaction amount
+759,46,16790.97,2026-05-20 16:56:36.299213,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+233,46,12441.13,2026-05-20 23:49:36.274190,Flipkart,Mumbai,0,NO,Normal Transaction
+938,46,17796.98,2026-05-21 04:21:36.300213,Amazon,Mumbai,75,NO,"High transaction amount, Night transaction"
+248,46,17955.34,2026-05-21 20:16:36.274190,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+80,46,2496.52,2026-05-22 04:57:36.272193,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+738,47,1195.55,2026-05-10 04:56:36.299213,Flipkart,Bangalore,25,NO,Night transaction
+191,47,15638.98,2026-05-10 19:47:36.273193,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+192,47,6231.92,2026-05-11 06:28:36.273193,ATM,Bangalore,20,NO,Suspicious merchant
+746,47,2944.68,2026-05-11 09:03:36.299213,Flipkart,Delhi,20,NO,High-risk location
+999,47,587.62,2026-05-11 14:27:36.301213,Swiggy,Bangalore,0,NO,Normal Transaction
+494,47,570.53,2026-05-12 17:23:36.297214,ATM,Bangalore,20,NO,Suspicious merchant
+259,47,7792.96,2026-05-14 03:59:36.274190,Amazon,Kolkata,25,NO,Night transaction
+130,47,9688.8,2026-05-14 18:42:36.273193,Amazon,Kolkata,0,NO,Normal Transaction
+816,47,4530.67,2026-05-16 12:26:36.299213,Swiggy,Bangalore,0,NO,Normal Transaction
+99,47,18355.19,2026-05-20 11:15:36.273193,ATM,Delhi,90,YES,"High transaction amount, Suspicious merchant, High-risk location"
+253,47,1973.84,2026-05-20 22:03:36.274190,Uber,Bangalore,0,NO,Normal Transaction
+97,47,19523.07,2026-05-22 08:28:36.273193,Swiggy,Delhi,110,YES,"High transaction amount, Unusual spending spike, High-risk location"
+176,48,14608.14,2026-05-08 18:46:36.273193,Amazon,Delhi,20,NO,High-risk location
+238,48,5101.34,2026-05-08 22:04:36.274190,Uber,Delhi,20,NO,High-risk location
+68,48,7810.53,2026-05-09 01:01:36.272193,Amazon,Kolkata,25,NO,Night transaction
+295,48,7069.02,2026-05-09 16:40:36.274190,ATM,Kolkata,20,NO,Suspicious merchant
+370,48,7852.79,2026-05-10 03:22:36.296217,Amazon,Kolkata,25,NO,Night transaction
+848,48,1166.48,2026-05-10 23:29:36.300213,Uber,Delhi,20,NO,High-risk location
+142,48,9574.02,2026-05-11 08:05:36.273193,Swiggy,Kolkata,0,NO,Normal Transaction
+257,48,11174.68,2026-05-12 01:48:36.274190,ATM,Mumbai,45,NO,"Night transaction, Suspicious merchant"
+18,48,12388.7,2026-05-12 09:44:36.272193,Amazon,Delhi,20,NO,High-risk location
+895,48,3694.78,2026-05-12 11:03:36.300213,Uber,Kolkata,0,NO,Normal Transaction
+6,48,11433.5,2026-05-12 16:26:36.272193,ATM,Bangalore,20,NO,Suspicious merchant
+457,48,8104.26,2026-05-13 20:47:36.297214,ATM,Delhi,40,NO,"Suspicious merchant, High-risk location"
+454,48,15965.98,2026-05-14 02:16:36.297214,Swiggy,Kolkata,75,NO,"High transaction amount, Night transaction"
+124,48,10283.29,2026-05-14 02:48:36.273193,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+879,48,9514.62,2026-05-14 07:01:36.300213,Flipkart,Bangalore,0,NO,Normal Transaction
+104,48,12720.28,2026-05-14 09:54:36.273193,Amazon,Delhi,20,NO,High-risk location
+305,48,16634.44,2026-05-14 16:50:36.274190,Amazon,Delhi,70,NO,"High transaction amount, High-risk location"
+628,48,4122.01,2026-05-15 02:12:36.298213,Amazon,Bangalore,25,NO,Night transaction
+157,48,13702.78,2026-05-15 12:08:36.273193,Swiggy,Kolkata,0,NO,Normal Transaction
+380,48,17622.14,2026-05-15 17:36:36.296217,Swiggy,Mumbai,50,NO,High transaction amount
+108,48,6739.85,2026-05-17 03:25:36.273193,Swiggy,Bangalore,25,NO,Night transaction
+144,48,13294.94,2026-05-18 07:13:36.273193,Swiggy,Delhi,20,NO,High-risk location
+502,48,5250.14,2026-05-18 09:56:36.297214,ATM,Bangalore,20,NO,Suspicious merchant
+196,48,12975.76,2026-05-18 17:13:36.273193,Flipkart,Mumbai,0,NO,Normal Transaction
+119,48,7838.42,2026-05-18 20:52:36.273193,Flipkart,Mumbai,0,NO,Normal Transaction
+431,48,7377.73,2026-05-19 04:06:36.296217,Uber,Kolkata,25,NO,Night transaction
+436,48,11635.13,2026-05-19 15:36:36.296217,Flipkart,Mumbai,0,NO,Normal Transaction
+993,48,12761.39,2026-05-20 09:08:36.301213,Swiggy,Bangalore,0,NO,Normal Transaction
+87,48,10368.53,2026-05-21 13:18:36.273193,Uber,Kolkata,0,NO,Normal Transaction
+201,48,7052.36,2026-05-21 15:32:36.273193,ATM,Mumbai,20,NO,Suspicious merchant
+812,48,14405.97,2026-05-21 15:36:36.299213,ATM,Kolkata,20,NO,Suspicious merchant
+912,48,4662.25,2026-05-22 06:32:36.300213,Uber,Delhi,20,NO,High-risk location
+636,48,2108.11,2026-05-22 09:06:36.298213,Uber,Delhi,20,NO,High-risk location
+205,48,16354.55,2026-05-22 11:04:36.273193,ATM,Mumbai,70,NO,"High transaction amount, Suspicious merchant"
+381,49,19135.67,2026-05-09 20:49:36.296217,Amazon,Kolkata,50,NO,High transaction amount
+808,49,5736.46,2026-05-10 00:07:36.299213,Swiggy,Kolkata,25,NO,Night transaction
+648,49,1930.06,2026-05-10 07:01:36.298213,Flipkart,Bangalore,0,NO,Normal Transaction
+819,49,11904.68,2026-05-10 21:27:36.299213,Uber,Mumbai,0,NO,Normal Transaction
+352,49,15926.07,2026-05-11 06:33:36.296217,Swiggy,Kolkata,50,NO,High transaction amount
+711,49,9665.03,2026-05-11 08:05:36.299213,Swiggy,Delhi,20,NO,High-risk location
+30,49,7596.13,2026-05-11 11:37:36.272193,Amazon,Delhi,20,NO,High-risk location
+340,49,12585.42,2026-05-11 20:27:36.296217,Swiggy,Bangalore,0,NO,Normal Transaction
+161,49,12293.71,2026-05-11 22:12:36.273193,Uber,Kolkata,0,NO,Normal Transaction
+409,49,16359.05,2026-05-13 20:41:36.296217,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+369,49,9271.47,2026-05-15 00:59:36.296217,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+667,49,3152.42,2026-05-15 02:42:36.298213,Flipkart,Delhi,45,NO,"Night transaction, High-risk location"
+564,49,12898.77,2026-05-15 12:40:36.297214,Amazon,Kolkata,0,NO,Normal Transaction
+190,49,18114.34,2026-05-15 21:40:36.273193,ATM,Bangalore,70,NO,"High transaction amount, Suspicious merchant"
+532,49,19692.46,2026-05-17 19:08:36.297214,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+873,49,17971.79,2026-05-18 04:31:36.300213,Amazon,Bangalore,75,NO,"High transaction amount, Night transaction"
+552,49,10511.65,2026-05-18 06:34:36.297214,Amazon,Kolkata,0,NO,Normal Transaction
+992,49,6085.04,2026-05-18 07:47:36.301213,ATM,Bangalore,20,NO,Suspicious merchant
+854,49,16343.58,2026-05-18 10:19:36.300213,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+860,49,6991.29,2026-05-18 14:35:36.300213,Swiggy,Mumbai,0,NO,Normal Transaction
+133,49,19323.44,2026-05-18 18:02:36.273193,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+432,49,7373.53,2026-05-19 01:03:36.296217,Swiggy,Delhi,45,NO,"Night transaction, High-risk location"
+697,49,1403.88,2026-05-19 10:08:36.298213,Swiggy,Kolkata,0,NO,Normal Transaction
+467,49,5923.92,2026-05-20 11:44:36.297214,Amazon,Kolkata,0,NO,Normal Transaction
+171,49,17054.7,2026-05-20 16:44:36.273193,Uber,Kolkata,50,NO,High transaction amount
+810,49,10985.14,2026-05-20 17:46:36.299213,Uber,Mumbai,0,NO,Normal Transaction
+465,49,17684.34,2026-05-21 23:31:36.297214,Uber,Delhi,70,NO,"High transaction amount, High-risk location"
+216,50,11912.55,2026-05-11 06:27:36.274190,ATM,Bangalore,20,NO,Suspicious merchant
+134,50,18258.71,2026-05-11 13:35:36.273193,Flipkart,Delhi,70,NO,"High transaction amount, High-risk location"
+910,50,19308.44,2026-05-12 10:46:36.300213,ATM,Kolkata,70,NO,"High transaction amount, Suspicious merchant"
+559,50,12484.39,2026-05-13 06:24:36.297214,Swiggy,Mumbai,0,NO,Normal Transaction
+262,50,10115.73,2026-05-15 08:00:36.274190,Amazon,Delhi,20,NO,High-risk location
+959,50,14453.66,2026-05-16 03:41:36.301213,Amazon,Delhi,45,NO,"Night transaction, High-risk location"
+443,50,4798.37,2026-05-17 12:47:36.296217,Amazon,Bangalore,0,NO,Normal Transaction
+688,50,13701.54,2026-05-18 16:53:36.298213,Uber,Delhi,20,NO,High-risk location
+834,50,9394.05,2026-05-20 20:15:36.300213,Uber,Kolkata,0,NO,Normal Transaction
+897,50,10866.22,2026-05-21 17:59:36.300213,Flipkart,Mumbai,0,NO,Normal Transaction

@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="c1c79b3a-2a22-4617-8d11-518c75ed15da" name="Changes" comment="" />
+    <list default="true" id="c1c79b3a-2a22-4617-8d11-518c75ed15da" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/BankingTransactionFraudAnalysis.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/BankingTransactionFraudAnalysis.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/c43f0b1b-6ee4-4535-abb0-921e69dee04a.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/dataSources/c43f0b1b-6ee4-4535-abb0-921e69dee04a/storage_v2/_src_/schema/main.uQUzAA.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/fraud_engine_expl.md" beforeDir="false" afterPath="$PROJECT_DIR$/src/fraud_engine_expl.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -10,10 +17,10 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3E3wcke1gfoXSMrJY1S3QkhpG7t" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -26,6 +33,7 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "master",
+    "nodejs_package_manager_path": "npm",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -44,6 +52,7 @@
       <option name="presentableId" value="Default" />
       <updated>1779420642861</updated>
       <workItem from="1779420643949" duration="2000" />
+      <workItem from="1779528786265" duration="2860000" />
     </task>
     <servers />
   </component>

@@ -21,6 +21,12 @@ This project was built to simulate a **real-world fraud analysis pipeline** usin
 
 ---
 
+# Live Project
+
+### 🔗 Live Demo
+**Streamlit Application:**  
+https://bankfraudanalysis-du5zablusrbnxdrbrf3bai.streamlit.app/
+
 # Features
 
 ✅ Synthetic Banking Transaction Generation
